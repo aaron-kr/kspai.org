@@ -13,7 +13,7 @@
   {% if include.link %}
     <span class="conf-aside-poster-hint">
       <span data-lang="ko">포스터 크게 보기 ↗</span>
-      <span data-lang="en">View full poster ↗</span>
+      <span data-lang="en">View full poster ↗</span><span data-lang="fr">Voir l'affiche complète ↗</span>
     </span>
   </a>
   {% endif %}
@@ -21,19 +21,19 @@
 <div class="conf-poster-placeholder" aria-hidden="true">
   <span class="conf-poster-ph-label">
     <span data-lang="ko">포스터 준비 중</span>
-    <span data-lang="en">POSTER COMING SOON</span>
+    <span data-lang="en">POSTER COMING SOON</span><span data-lang="fr">AFFICHE À VENIR</span>
   </span>
   <p class="conf-poster-ph-title">
     <span data-lang="ko">{{ c.title_ko }}</span>
-    <span data-lang="en">{{ c.title_en }}</span>
+    <span data-lang="en">{{ c.title_en }}</span><span data-lang="fr">{{ c.title_fr | default: c.title_en }}</span>
   </p>
   <p class="conf-poster-ph-date">
     <span data-lang="ko">{{ c.date_ko }}</span>
-    <span data-lang="en">{{ c.date_en }}</span>
+    <span data-lang="en">{{ c.date_en }}</span><span data-lang="fr">{{ c.date_fr | default: c.date_en }}</span>
   </p>
   <p class="conf-poster-ph-venue">
     <span data-lang="ko">{{ c.venue_ko }}</span>
-    <span data-lang="en">{{ c.venue_en }}</span>
+    <span data-lang="en">{{ c.venue_en }}</span><span data-lang="fr">{{ c.venue_fr | default: c.venue_en }}</span>
   </p>
 </div>
 {% endif %}

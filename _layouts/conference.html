@@ -17,22 +17,22 @@ layout: default
       <p class="mono" style="color: var(--hero-text-sub); font-size: 13px; margin-bottom: 12px;">
         <a href="{{ '/conferences/' | relative_url }}" style="color: inherit; text-decoration: none;">
           <span data-lang="ko">← 학술대회</span>
-          <span data-lang="en">← Conferences</span>
+          <span data-lang="en">← Conferences</span><span data-lang="fr">← Congrès</span>
         </a>
       </p>
       {% if conf.partner_event %}
       <p class="conf-partner-label mono">
         <span data-lang="ko">협력 학술대회</span>
-        <span data-lang="en">Partner Conference</span>
+        <span data-lang="en">Partner Conference</span><span data-lang="fr">Congrès partenaire</span>
       </p>
       {% endif %}
       <h1 class="page-hero-title">
         <span data-lang="ko">{{ conf.title_ko }}</span>
-        <span data-lang="en">{{ conf.title_en }}</span>
+        <span data-lang="en">{{ conf.title_en }}</span><span data-lang="fr">{{ conf.title_fr | default: conf.title_en }}</span>
       </h1>
       <p class="page-hero-subtitle">
         <span data-lang="ko">{{ conf.subtitle_ko }}</span>
-        <span data-lang="en">{{ conf.subtitle_en }}</span>
+        <span data-lang="en">{{ conf.subtitle_en }}</span><span data-lang="fr">{{ conf.subtitle_fr | default: conf.subtitle_en }}</span>
       </p>
     </div>
   </div>
@@ -59,38 +59,38 @@ layout: default
 
       <div class="conf-meta-row" style="margin-bottom: 28px;">
         <div class="conf-meta-item">
-          <span class="conf-meta-label"><span data-lang="ko">일시</span><span data-lang="en">Date</span></span>
+          <span class="conf-meta-label"><span data-lang="ko">일시</span><span data-lang="en">Date</span><span data-lang="fr">Date</span></span>
           <span class="conf-meta-value">
             <span data-lang="ko">{{ conf.date_ko }}</span>
-            <span data-lang="en">{{ conf.date_en }}</span>
+            <span data-lang="en">{{ conf.date_en }}</span><span data-lang="fr">{{ conf.date_fr | default: conf.date_en }}</span>
           </span>
         </div>
         <div class="conf-meta-item">
-          <span class="conf-meta-label"><span data-lang="ko">장소</span><span data-lang="en">Venue</span></span>
+          <span class="conf-meta-label"><span data-lang="ko">장소</span><span data-lang="en">Venue</span><span data-lang="fr">Lieu</span></span>
           <span class="conf-meta-value">
             <span data-lang="ko">{{ conf.venue_ko }}, {{ conf.city_ko }}</span>
-            <span data-lang="en">{{ conf.venue_en }}, {{ conf.city_en }}</span>
+            <span data-lang="en">{{ conf.venue_en }}, {{ conf.city_en }}</span><span data-lang="fr">{{ conf.venue_fr | default: conf.venue_en }}, {{ conf.city_fr | default: conf.city_en }}</span>
             {% if conf.address_ko %}
             <br><small>
               <span data-lang="ko">{{ conf.address_ko }}</span>
-              <span data-lang="en">{{ conf.address_en }}</span>
-              {% if conf.map_url and conf.map_url != "" %}· <a href="{{ conf.map_url }}" target="_blank" rel="noopener"><span data-lang="ko">지도</span><span data-lang="en">Map</span></a>{% endif %}
+              <span data-lang="en">{{ conf.address_en }}</span><span data-lang="fr">{{ conf.address_fr | default: conf.address_en }}</span>
+              {% if conf.map_url and conf.map_url != "" %}· <a href="{{ conf.map_url }}" target="_blank" rel="noopener"><span data-lang="ko">지도</span><span data-lang="en">Map</span><span data-lang="fr">Plan</span></a>{% endif %}
             </small>
             {% endif %}
           </span>
         </div>
         <div class="conf-meta-item">
-          <span class="conf-meta-label"><span data-lang="ko">발표 형식</span><span data-lang="en">Formats</span></span>
+          <span class="conf-meta-label"><span data-lang="ko">발표 형식</span><span data-lang="en">Formats</span><span data-lang="fr">Formats</span></span>
           <span class="conf-meta-value">
             <span data-lang="ko">{{ conf.formats_ko }}</span>
-            <span data-lang="en">{{ conf.formats_en }}</span>
+            <span data-lang="en">{{ conf.formats_en }}</span><span data-lang="fr">{{ conf.formats_fr | default: conf.formats_en }}</span>
           </span>
         </div>
       </div>
 
       <p class="conf-desc" style="font-size: 15px; line-height: 1.8; margin-bottom: 28px;">
         <span data-lang="ko">{{ conf.description_ko }}</span>
-        <span data-lang="en">{{ conf.description_en }}</span>
+        <span data-lang="en">{{ conf.description_en }}</span><span data-lang="fr">{{ conf.description_fr | default: conf.description_en }}</span>
       </p>
 
       <!-- Key Dates -->
@@ -101,13 +101,13 @@ layout: default
       <div style="margin-bottom: 28px;">
         <p class="meta-label" style="margin-bottom: 10px;">
           <span data-lang="ko">발표 분야</span>
-          <span data-lang="en">Topics</span>
+          <span data-lang="en">Topics</span><span data-lang="fr">Thèmes</span>
         </p>
         <div style="display: flex; flex-wrap: wrap; gap: 8px;">
           {% for topic in conf.topics %}
           <span class="topic-chip">
             <span data-lang="ko">{{ topic.ko }}</span>
-            <span data-lang="en">{{ topic.en }}</span>
+            <span data-lang="en">{{ topic.en }}</span><span data-lang="fr">{{ topic.fr | default: topic.en }}</span>
           </span>
           {% endfor %}
         </div>
@@ -120,29 +120,29 @@ layout: default
         {% if conf.registration_open and conf.registration_link != "" %}
         <a href="{{ conf.registration_link }}" class="btn btn-primary" target="_blank" rel="noopener">
           <span data-lang="ko">사전등록 →</span>
-          <span data-lang="en">Pre-register →</span>
+          <span data-lang="en">Pre-register →</span><span data-lang="fr">Préinscription →</span>
         </a>
         {% endif %}
         {% elsif conf.cfp_link and conf.cfp_link != "" %}
         <a href="{{ conf.cfp_link }}" class="btn btn-primary">
           <span data-lang="ko">논문 접수 →</span>
-          <span data-lang="en">Submit Paper →</span>
+          <span data-lang="en">Submit Paper →</span><span data-lang="fr">Soumettre un article →</span>
         </a>
         {% else %}
         <a href="{{ '/submit/' | relative_url }}" class="btn btn-primary">
           <span data-lang="ko">논문 투고 안내</span>
-          <span data-lang="en">Submission Guide</span>
+          <span data-lang="en">Submission Guide</span><span data-lang="fr">Guide de soumission</span>
         </a>
         {% endif %}
         {% if conf.contact_email %}
         <a href="mailto:{{ conf.contact_email }}" class="btn btn-outline">
           <span data-lang="ko">문의하기</span>
-          <span data-lang="en">Contact</span>
+          <span data-lang="en">Contact</span><span data-lang="fr">Contact</span>
         </a>
         {% else %}
         <a href="{{ '/contact/' | relative_url }}" class="btn btn-outline">
           <span data-lang="ko">문의하기</span>
-          <span data-lang="en">Contact Us</span>
+          <span data-lang="en">Contact Us</span><span data-lang="fr">Nous contacter</span>
         </a>
         {% endif %}
       </div>
@@ -167,16 +167,16 @@ layout: default
       <div class="conf-aside-block">
         <p class="meta-label">
           <span data-lang="ko">문의</span>
-          <span data-lang="en">Inquiries</span>
+          <span data-lang="en">Inquiries</span><span data-lang="fr">Renseignements</span>
         </p>
         <ul class="conf-aside-list">
           <li>
             <strong>
               <span data-lang="ko">{{ conf.contact_name_ko }}</span>
-              <span data-lang="en">{{ conf.contact_name_en }}</span>
+              <span data-lang="en">{{ conf.contact_name_en }}</span><span data-lang="fr">{{ conf.contact_name_fr | default: conf.contact_name_en }}</span>
             </strong><br>
             <span data-lang="ko">{{ conf.contact_org_ko }}</span>
-            <span data-lang="en">{{ conf.contact_org_en }}</span>
+            <span data-lang="en">{{ conf.contact_org_en }}</span><span data-lang="fr">{{ conf.contact_org_fr | default: conf.contact_org_en }}</span>
           </li>
           {% if conf.contact_phone %}<li><a href="tel:{{ conf.contact_phone | remove: '-' }}">☎ {{ conf.contact_phone }}</a></li>{% endif %}
           <li><a href="mailto:{{ conf.contact_email }}">✉ {{ conf.contact_email }}</a></li>
@@ -184,7 +184,7 @@ layout: default
           <li>
             <a href="{{ conf.contact_url }}" target="_blank" rel="noopener">
               <span data-lang="ko">연구소 홈페이지 ↗</span>
-              <span data-lang="en">Institute website ↗</span>
+              <span data-lang="en">Institute website ↗</span><span data-lang="fr">Site de l'Institut ↗</span>
             </a>
           </li>
           {% endif %}
@@ -210,14 +210,14 @@ layout: default
       <div class="page-section">
         <h2 class="page-section-title">
           <span data-lang="ko">우수 논문 시상</span>
-          <span data-lang="en">Awards</span>
+          <span data-lang="en">Awards</span><span data-lang="fr">Prix</span>
         </h2>
         <div style="display: flex; flex-wrap: wrap; gap: 16px;">
           {% for award in conf.awards %}
           <div class="about-full-card" style="flex: 1; min-width: 180px; padding: 20px 24px;">
             <p class="officer-name">
               <span data-lang="ko">{{ award.ko }}</span>
-              <span data-lang="en">{{ award.en }}</span>
+              <span data-lang="en">{{ award.en }}</span><span data-lang="fr">{{ award.fr | default: award.en }}</span>
             </p>
           </div>
           {% endfor %}
@@ -229,23 +229,23 @@ layout: default
       <div class="page-section" id="registration">
         <h2 class="page-section-title">
           <span data-lang="ko">참가 등록</span>
-          <span data-lang="en">Registration</span>
+          <span data-lang="en">Registration</span><span data-lang="fr">Inscription</span>
         </h2>
         {% if conf.registration_open %}
         <p class="page-section-text">
           <span data-lang="ko">{{ conf.fee_note_ko }}</span>
-          <span data-lang="en">{{ conf.fee_note_en }}</span>
+          <span data-lang="en">{{ conf.fee_note_en }}</span><span data-lang="fr">{{ conf.fee_note_fr | default: conf.fee_note_en }}</span>
         </p>
         <a href="{{ conf.registration_link }}" class="btn btn-primary" target="_blank" rel="noopener">
           <span data-lang="ko">참가 등록 →</span>
-          <span data-lang="en">Register Now →</span>
+          <span data-lang="en">Register Now →</span><span data-lang="fr">S'inscrire →</span>
         </a>
         {% else %}
         <div class="coming-soon-banner">
           <span>📋</span>
           <span>
             <span data-lang="ko">{{ conf.fee_note_ko }}</span>
-            <span data-lang="en">{{ conf.fee_note_en }}</span>
+            <span data-lang="en">{{ conf.fee_note_en }}</span><span data-lang="fr">{{ conf.fee_note_fr | default: conf.fee_note_en }}</span>
           </span>
         </div>
         {% endif %}
@@ -256,13 +256,13 @@ layout: default
       <div class="page-section page-section--compact">
         <p class="meta-label" style="margin-bottom: 12px;">
           <span data-lang="ko">후원 기업</span>
-          <span data-lang="en">Sponsors</span>
+          <span data-lang="en">Sponsors</span><span data-lang="fr">Parrains</span>
         </p>
         <div style="display: flex; flex-wrap: wrap; gap: 8px;">
           {% for sponsor in conf.sponsors %}
           <span class="topic-chip">
             <span data-lang="ko">{{ sponsor.name_ko }}</span>
-            <span data-lang="en">{{ sponsor.name_en }}</span>
+            <span data-lang="en">{{ sponsor.name_en }}</span><span data-lang="fr">{{ sponsor.name_fr | default: sponsor.name_en }}</span>
           </span>
           {% endfor %}
         </div>
@@ -283,13 +283,13 @@ layout: default
       <span>⚠️</span>
       <span>
         <span data-lang="ko">학술대회 정보를 찾을 수 없습니다.</span>
-        <span data-lang="en">Conference information not found.</span>
+        <span data-lang="en">Conference information not found.</span><span data-lang="fr">Informations sur le congrès introuvables.</span>
       </span>
     </div>
     <p style="margin-top: 20px;">
       <a href="{{ '/conferences/' | relative_url }}" class="btn btn-outline">
         <span data-lang="ko">← 학술대회 목록으로</span>
-        <span data-lang="en">← Back to Conferences</span>
+        <span data-lang="en">← Back to Conferences</span><span data-lang="fr">← Retour aux congrès</span>
       </a>
     </p>
   </div>

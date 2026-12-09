@@ -6,7 +6,7 @@
       <a href="{{ '/research/' | relative_url }}" class="section-page-link"
          aria-label="연구분야 자세히 보기 / View full Research page">
         <span data-lang="ko">자세히 보기 →</span>
-        <span data-lang="en">Full Research page →</span>
+        <span data-lang="en">Full Research page →</span><span data-lang="fr">Page « Recherche » complète →</span>
       </a>
     </div>
     <p class="section-subtitle" data-i18n="research.subtitle">
@@ -19,16 +19,16 @@
         <div class="research-num mono">{{ area.num }}</div>
         <h3 class="research-title">
           <span data-lang="ko">{{ area.title_ko }}</span>
-          <span data-lang="en">{{ area.title_en }}</span>
+          <span data-lang="en">{{ area.title_en }}</span><span data-lang="fr">{{ area.title_fr | default: area.title_en }}</span>
           <br>
           <span class="research-subtitle-lang">
             <span data-lang="ko">{{ area.subtitle_ko }}</span>
-            <span data-lang="en">{{ area.subtitle_en }}</span>
+            <span data-lang="en">{{ area.subtitle_en }}</span><span data-lang="fr">{{ area.subtitle_fr | default: area.subtitle_en }}</span>
           </span>
         </h3>
         <p class="research-desc">
           <span data-lang="ko">{{ area.desc_ko }}</span>
-          <span data-lang="en">{{ area.desc_en }}</span>
+          <span data-lang="en">{{ area.desc_en }}</span><span data-lang="fr">{{ area.desc_fr | default: area.desc_en }}</span>
         </p>
       </div>
       {% endfor %}

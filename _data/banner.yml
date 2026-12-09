@@ -14,7 +14,9 @@ expires: "2027-01-29"     # YYYY-MM-DD — banner hides itself (client-side) aft
 
 message_ko: "📢 논문 모집 — 2027 동계 공동학술대회 (12월 31일 마감) · 학술지 「피지컬 AI 연구」 창간호"
 message_en: "📢 Call for papers — 2027 Winter Joint Conference (deadline Dec 31) · Physical AI Research inaugural issue"
+message_fr: "📢 Appel à contributions — Congrès conjoint d'hiver 2027 (date limite : 31 déc.) · Premier numéro de Physical AI Research"
 
 link_url: "/news/call-for-papers/"
 link_label_ko: "논문 모집 안내 →"
 link_label_en: "Details →"
+link_label_fr: "Détails →"

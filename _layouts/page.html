@@ -17,12 +17,12 @@ layout: default
       {% endif %}
       <h1 class="page-title">
         <span data-lang="ko">{{ page.title_ko | default: page.title }}</span>
-        <span data-lang="en">{{ page.title_en | default: page.title }}</span>
+        <span data-lang="en">{{ page.title_en | default: page.title }}</span><span data-lang="fr">{{ page.title_fr | default: page.title_en | default: page.title }}</span>
       </h1>
       {% if page.subtitle_ko %}
       <p class="page-subtitle">
         <span data-lang="ko">{{ page.subtitle_ko }}</span>
-        <span data-lang="en">{{ page.subtitle_en }}</span>
+        <span data-lang="en">{{ page.subtitle_en }}</span><span data-lang="fr">{{ page.subtitle_fr | default: page.subtitle_en }}</span>
       </p>
       {% endif %}
     </div>
@@ -34,7 +34,7 @@ layout: default
 
     <div class="page-back">
       <a href="{{ '/' | relative_url }}" class="btn btn-outline">
-        ← <span data-lang="ko">홈으로</span><span data-lang="en">Back to Home</span>
+        ← <span data-lang="ko">홈으로</span><span data-lang="en">Back to Home</span><span data-lang="fr">Retour à l'accueil</span>
       </a>
     </div>
 

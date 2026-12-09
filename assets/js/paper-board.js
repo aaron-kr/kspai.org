@@ -9,7 +9,8 @@
 (function () {
   'use strict';
 
-  var isEn = function () { return document.documentElement.getAttribute('lang') === 'en'; };
+  // Messages exist in ko/en only; French readers get English.
+  var isEn = function () { return document.documentElement.getAttribute('lang') !== 'ko'; };
   var t = function (ko, en) { return isEn() ? en : ko; };
 
   var ERRORS = {

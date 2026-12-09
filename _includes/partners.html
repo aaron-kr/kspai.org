@@ -5,7 +5,7 @@
     <div class="partners-inner">
       <div class="partners-label mono">
         <span data-lang="ko">협력기관</span>
-        <span data-lang="en">Partners</span>
+        <span data-lang="en">Partners</span><span data-lang="fr">Partenaires</span>
       </div>
       <div class="partners-list">
         {% for partner in active_partners %}
@@ -15,7 +15,7 @@
           {% else %}
           <span class="partner-name">
             <span data-lang="ko">{{ partner.name_ko }}</span>
-            <span data-lang="en">{{ partner.name_en }}</span>
+            <span data-lang="en">{{ partner.name_en }}</span><span data-lang="fr">{{ partner.name_fr | default: partner.name_en }}</span>
           </span>
           {% endif %}
         </a>

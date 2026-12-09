@@ -14,13 +14,13 @@
 
       <h1 class="page-hero-title">
         <span data-lang="ko">{{ page.title_ko | default: page.title }}</span>
-        <span data-lang="en">{{ page.title_en | default: page.title }}</span>
+        <span data-lang="en">{{ page.title_en | default: page.title }}</span><span data-lang="fr">{{ page.title_fr | default: page.title_en | default: page.title }}</span>
       </h1>
 
       {% if page.subtitle_ko %}
       <p class="page-hero-subtitle">
         <span data-lang="ko">{{ page.subtitle_ko }}</span>
-        <span data-lang="en">{{ page.subtitle_en }}</span>
+        <span data-lang="en">{{ page.subtitle_en }}</span><span data-lang="fr">{{ page.subtitle_fr | default: page.subtitle_en }}</span>
       </p>
       {% endif %}
 

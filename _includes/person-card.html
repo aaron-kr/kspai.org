@@ -19,23 +19,23 @@
     {% if include.label_ko %}
     <p class="person-role">
       <span data-lang="ko">{{ include.label_ko }}</span>
-      <span data-lang="en">{{ include.label_en }}</span>
+      <span data-lang="en">{{ include.label_en }}</span><span data-lang="fr">{{ include.label_fr | default: include.label_en }}</span>
     </p>
     {% endif %}
     <p class="person-name">
       <span data-lang="ko">{{ p.name_ko }}</span>
-      <span data-lang="en">{{ p.name_en }}</span>
+      <span data-lang="en">{{ p.name_en }}</span><span data-lang="fr">{{ p.name_fr | default: p.name_en }}</span>
     </p>
     {% if p.affil_ko %}
     <p class="person-affil">
       <span data-lang="ko">{{ p.affil_ko }}</span>
-      <span data-lang="en">{{ p.affil_en }}</span>
+      <span data-lang="en">{{ p.affil_en }}</span><span data-lang="fr">{{ p.affil_fr | default: p.affil_en }}</span>
     </p>
     {% endif %}
     {% if p.note_ko %}
     <span class="person-note">
       <span data-lang="ko">{{ p.note_ko }}</span>
-      <span data-lang="en">{{ p.note_en }}</span>
+      <span data-lang="en">{{ p.note_en }}</span><span data-lang="fr">{{ p.note_fr | default: p.note_en }}</span>
     </span>
     {% endif %}
   </div>

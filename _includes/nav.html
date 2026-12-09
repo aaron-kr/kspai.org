@@ -25,7 +25,7 @@
                   aria-haspopup="true"
                   {% if item.i18n %}data-i18n="{{ item.i18n }}"{% endif %}>
             <span data-lang="ko">{{ item.title_ko }}</span>
-            <span data-lang="en">{{ item.title_en }}</span>
+            <span data-lang="en">{{ item.title_en }}</span><span data-lang="fr">{{ item.title_fr | default: item.title_en }}</span>
           </button>
           <div class="nav-dropdown" role="menu">
             <div class="nav-dropdown-inner">
@@ -38,7 +38,7 @@
                    role="menuitem"
                    {% if page.url == sub.url %}aria-current="page"{% endif %}>
                   <span data-lang="ko">{{ sub.title_ko }}</span>
-                  <span data-lang="en">{{ sub.title_en }}</span>
+                  <span data-lang="en">{{ sub.title_en }}</span><span data-lang="fr">{{ sub.title_fr | default: sub.title_en }}</span>
                 </a>
                 {% endif %}
               {% endfor %}
@@ -55,7 +55,7 @@
              {% if item.i18n %}data-i18n="{{ item.i18n }}"{% endif %}
              {% if page.url == item.url %}aria-current="page"{% endif %}>
             <span data-lang="ko">{{ item.title_ko }}</span>
-            <span data-lang="en">{{ item.title_en }}</span>
+            <span data-lang="en">{{ item.title_en }}</span><span data-lang="fr">{{ item.title_fr | default: item.title_en }}</span>
           </a>
         </li>
 
@@ -68,7 +68,11 @@
       <button class="theme-toggle" onclick="toggleTheme()" aria-label="테마 전환 / Toggle theme">
         <span class="theme-icon" aria-hidden="true">☀️</span>
       </button>
-      <button class="lang-toggle en" onclick="toggleLang()" aria-label="Switch to English">EN</button>
+      <select class="lang-toggle" onchange="setLang(this.value)" aria-label="언어 선택 / Language / Langue">
+        <option value="ko">KO</option>
+        <option value="en">EN</option>
+        <option value="fr">FR</option>
+      </select>
     </div>
 
     <!-- Hamburger -->
@@ -90,14 +94,14 @@
         <div class="mobile-menu-group">
           <div class="mobile-menu-group-title">
             <span data-lang="ko">{{ item.title_ko }}</span>
-            <span data-lang="en">{{ item.title_en }}</span>
+            <span data-lang="en">{{ item.title_en }}</span><span data-lang="fr">{{ item.title_fr | default: item.title_en }}</span>
           </div>
           {% for sub in item.items %}
             {% unless sub.divider %}
             <a href="{{ sub.url | relative_url }}" class="mobile-menu-item"
                {% if page.url == sub.url %}aria-current="page"{% endif %}>
               <span data-lang="ko">{{ sub.title_ko }}</span>
-              <span data-lang="en">{{ sub.title_en }}</span>
+              <span data-lang="en">{{ sub.title_en }}</span><span data-lang="fr">{{ sub.title_fr | default: sub.title_en }}</span>
             </a>
             {% endunless %}
           {% endfor %}
@@ -110,7 +114,7 @@
              class="mobile-menu-item mobile-menu-item--direct"
              {% if page.url == item.url %}aria-current="page"{% endif %}>
             <span data-lang="ko">{{ item.title_ko }}</span>
-            <span data-lang="en">{{ item.title_en }}</span>
+            <span data-lang="en">{{ item.title_en }}</span><span data-lang="fr">{{ item.title_fr | default: item.title_en }}</span>
           </a>
         </div>
         {% endif %}

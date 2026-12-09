@@ -23,15 +23,15 @@
   <div class="pb-status">
     <div class="pb-status-head">
       <span class="pb-state" data-pb-state>
-        <span data-lang="ko">접수 상태 확인 중</span><span data-lang="en">Checking status</span>
+        <span data-lang="ko">접수 상태 확인 중</span><span data-lang="en">Checking status</span><span data-lang="fr">Vérification du statut</span>
       </span>
       <span class="pb-dday mono" data-pb-dday></span>
     </div>
     <ol class="pb-rounds">
       {%- for r in b.rounds %}
       <li class="pb-round" data-closes="{{ r.closes }}">
-        <span class="pb-round-label"><span data-lang="ko">{{ r.label_ko }}</span><span data-lang="en">{{ r.label_en }}</span></span>
-        <span class="pb-round-date"><span data-lang="ko">{{ r.display_ko }}</span><span data-lang="en">{{ r.display_en }}</span></span>
+        <span class="pb-round-label"><span data-lang="ko">{{ r.label_ko }}</span><span data-lang="en">{{ r.label_en }}</span><span data-lang="fr">{{ r.label_fr | default: r.label_en }}</span></span>
+        <span class="pb-round-date"><span data-lang="ko">{{ r.display_ko }}</span><span data-lang="en">{{ r.display_en }}</span><span data-lang="fr">{{ r.display_fr | default: r.display_en }}</span></span>
       </li>
       {%- endfor %}
     </ol>
@@ -45,12 +45,12 @@
       <div class="download-card-title">{{ b.template_name }}</div>
       <p class="download-card-desc">
         <span data-lang="ko">반드시 이 양식으로 작성하여 제출해 주십시오.</span>
-        <span data-lang="en">Please prepare your paper with this template.</span>
+        <span data-lang="en">Please prepare your paper with this template.</span><span data-lang="fr">Veuillez préparer votre article avec ce modèle.</span>
       </p>
     </div>
     <div class="download-card-actions">
       <a href="{{ b.template_url | relative_url }}" class="btn btn-primary" download="{{ b.template_name }}">
-        <span data-lang="ko">↓ 양식 다운로드</span><span data-lang="en">↓ Download template</span>
+        <span data-lang="ko">↓ 양식 다운로드</span><span data-lang="en">↓ Download template</span><span data-lang="fr">↓ Télécharger le modèle</span>
       </a>
     </div>
   </div>
@@ -58,7 +58,7 @@
   <!-- ── Form ── -->
   <div class="page-section" id="{{ uid }}-form-section">
     <h2 class="page-section-title">
-      <span data-lang="ko">논문 제출</span><span data-lang="en">Submit Your Paper</span>
+      <span data-lang="ko">논문 제출</span><span data-lang="en">Submit Your Paper</span><span data-lang="fr">Soumettre votre article</span>
     </h2>
 
     {%- unless has_endpoint %}
@@ -66,7 +66,7 @@
       <span class="submit-note-icon" aria-hidden="true">📬</span>
       <div>
         <span data-lang="ko"><strong>온라인 접수 창을 준비하고 있습니다.</strong> 그동안에는 양식으로 작성한 논문을 <a href="mailto:{{ cfg.contact_email }}?subject=[{{ b.title_ko }}] 논문 제목">{{ cfg.contact_email }}</a>로 보내 주십시오.</span>
-        <span data-lang="en"><strong>The online form is being set up.</strong> Until then, please email your paper to <a href="mailto:{{ cfg.contact_email }}">{{ cfg.contact_email }}</a>.</span>
+        <span data-lang="en"><strong>The online form is being set up.</strong> Until then, please email your paper to <a href="mailto:{{ cfg.contact_email }}">{{ cfg.contact_email }}</a>.</span><span data-lang="fr"><strong>Le formulaire en ligne est en cours de mise en place.</strong> En attendant, envoyez votre article par courriel à <a href="mailto:{{ cfg.contact_email }}">{{ cfg.contact_email }}</a>.</span>
       </div>
     </div>
     {%- endunless %}
@@ -79,19 +79,19 @@
       </div>
 
       <fieldset class="pb-fieldset">
-        <legend><span data-lang="ko">논문 정보</span><span data-lang="en">Paper</span></legend>
+        <legend><span data-lang="ko">논문 정보</span><span data-lang="en">Paper</span><span data-lang="fr">Article</span></legend>
 
         <div class="pb-field pb-field--wide">
-          <label for="{{ uid }}-title_ko"><span data-lang="ko">논문 제목 (국문)</span><span data-lang="en">Title (Korean)</span> <b class="pb-req">*</b></label>
+          <label for="{{ uid }}-title_ko"><span data-lang="ko">논문 제목 (국문)</span><span data-lang="en">Title (Korean)</span><span data-lang="fr">Titre (coréen)</span> <b class="pb-req">*</b></label>
           <input id="{{ uid }}-title_ko" name="title_ko" type="text" maxlength="300" required>
         </div>
         <div class="pb-field pb-field--wide">
-          <label for="{{ uid }}-title_en"><span data-lang="ko">논문 제목 (영문)</span><span data-lang="en">Title (English)</span>{% if b.kind == "journal" %} <b class="pb-req">*</b>{% endif %}</label>
+          <label for="{{ uid }}-title_en"><span data-lang="ko">논문 제목 (영문)</span><span data-lang="en">Title (English)</span><span data-lang="fr">Titre (anglais)</span>{% if b.kind == "journal" %} <b class="pb-req">*</b>{% endif %}</label>
           <input id="{{ uid }}-title_en" name="title_en" type="text" maxlength="300" {% if b.kind == "journal" %}required{% endif %}>
         </div>
 
         <div class="pb-field">
-          <label for="{{ uid }}-track"><span data-lang="ko">투고 분야</span><span data-lang="en">Track</span> <b class="pb-req">*</b></label>
+          <label for="{{ uid }}-track"><span data-lang="ko">투고 분야</span><span data-lang="en">Track</span><span data-lang="fr">Thématique</span> <b class="pb-req">*</b></label>
           <select id="{{ uid }}-track" name="track" required>
             <option value="">— 선택 / Select —</option>
             {%- if b.kind == "journal" %}
@@ -117,13 +117,13 @@
 
         <div class="pb-field">
           {%- if b.kind == "journal" %}
-          <label for="{{ uid }}-type"><span data-lang="ko">논문 종류</span><span data-lang="en">Article type</span> <b class="pb-req">*</b></label>
+          <label for="{{ uid }}-type"><span data-lang="ko">논문 종류</span><span data-lang="en">Article type</span><span data-lang="fr">Type d'article</span> <b class="pb-req">*</b></label>
           <select id="{{ uid }}-type" name="type" required>
             <option value="">— 선택 / Select —</option>
             {%- for t in b.types %}<option value="{{ t.ko }}">{{ t.ko }} ({{ t.en }})</option>{%- endfor %}
           </select>
           {%- else %}
-          <label for="{{ uid }}-type"><span data-lang="ko">발표 형식</span><span data-lang="en">Presentation format</span> <b class="pb-req">*</b></label>
+          <label for="{{ uid }}-type"><span data-lang="ko">발표 형식</span><span data-lang="en">Presentation format</span><span data-lang="fr">Format de présentation</span> <b class="pb-req">*</b></label>
           <select id="{{ uid }}-type" name="type" required>
             <option value="">— 선택 / Select —</option>
             {%- for t in b.formats %}<option value="{{ t.ko }}">{{ t.ko }} ({{ t.en }})</option>{%- endfor %}
@@ -132,7 +132,7 @@
         </div>
 
         <div class="pb-field pb-field--wide">
-          <label for="{{ uid }}-keywords"><span data-lang="ko">키워드 (국문·영문 각 5개 이상, 쉼표로 구분)</span><span data-lang="en">Keywords (5+ in Korean and English, comma-separated)</span>{% if b.kind == "journal" %} <b class="pb-req">*</b>{% endif %}</label>
+          <label for="{{ uid }}-keywords"><span data-lang="ko">키워드 (국문·영문 각 5개 이상, 쉼표로 구분)</span><span data-lang="en">Keywords (5+ in Korean and English, comma-separated)</span><span data-lang="fr">Mots-clés (5 ou plus, en coréen et en anglais, séparés par des virgules)</span>{% if b.kind == "journal" %} <b class="pb-req">*</b>{% endif %}</label>
           <input id="{{ uid }}-keywords" name="keywords" type="text" maxlength="500" {% if b.kind == "journal" %}required{% endif %}>
         </div>
       </fieldset>
@@ -140,33 +140,33 @@
       <fieldset class="pb-fieldset">
         <legend>
           {%- if b.kind == "journal" -%}
-          <span data-lang="ko">투고자 (교신저자)</span><span data-lang="en">Submitting / corresponding author</span>
+          <span data-lang="ko">투고자 (교신저자)</span><span data-lang="en">Submitting / corresponding author</span><span data-lang="fr">Auteur soumettant / correspondant</span>
           {%- else -%}
-          <span data-lang="ko">투고자 (발표자)</span><span data-lang="en">Submitter / presenter</span>
+          <span data-lang="ko">투고자 (발표자)</span><span data-lang="en">Submitter / presenter</span><span data-lang="fr">Auteur soumettant / présentateur</span>
           {%- endif -%}
         </legend>
         <div class="pb-field">
-          <label for="{{ uid }}-name"><span data-lang="ko">성명</span><span data-lang="en">Name</span> <b class="pb-req">*</b></label>
+          <label for="{{ uid }}-name"><span data-lang="ko">성명</span><span data-lang="en">Name</span><span data-lang="fr">Nom</span> <b class="pb-req">*</b></label>
           <input id="{{ uid }}-name" name="name" type="text" maxlength="80" autocomplete="name" required>
         </div>
         <div class="pb-field">
-          <label for="{{ uid }}-affiliation"><span data-lang="ko">소속</span><span data-lang="en">Affiliation</span> <b class="pb-req">*</b></label>
+          <label for="{{ uid }}-affiliation"><span data-lang="ko">소속</span><span data-lang="en">Affiliation</span><span data-lang="fr">Affiliation</span> <b class="pb-req">*</b></label>
           <input id="{{ uid }}-affiliation" name="affiliation" type="text" maxlength="200" autocomplete="organization" required>
         </div>
         <div class="pb-field">
-          <label for="{{ uid }}-position"><span data-lang="ko">직위</span><span data-lang="en">Position</span></label>
+          <label for="{{ uid }}-position"><span data-lang="ko">직위</span><span data-lang="en">Position</span><span data-lang="fr">Fonction</span></label>
           <input id="{{ uid }}-position" name="position" type="text" maxlength="80" placeholder="교수 / 박사과정 / 연구원 …">
         </div>
         <div class="pb-field">
-          <label for="{{ uid }}-email"><span data-lang="ko">이메일</span><span data-lang="en">Email</span> <b class="pb-req">*</b></label>
+          <label for="{{ uid }}-email"><span data-lang="ko">이메일</span><span data-lang="en">Email</span><span data-lang="fr">Courriel</span> <b class="pb-req">*</b></label>
           <input id="{{ uid }}-email" name="email" type="email" maxlength="200" autocomplete="email" required>
         </div>
         <div class="pb-field">
-          <label for="{{ uid }}-phone"><span data-lang="ko">연락처</span><span data-lang="en">Phone</span> <b class="pb-req">*</b></label>
+          <label for="{{ uid }}-phone"><span data-lang="ko">연락처</span><span data-lang="en">Phone</span><span data-lang="fr">Téléphone</span> <b class="pb-req">*</b></label>
           <input id="{{ uid }}-phone" name="phone" type="tel" maxlength="40" autocomplete="tel" required placeholder="010-0000-0000">
         </div>
         <div class="pb-field">
-          <label for="{{ uid }}-student"><span data-lang="ko">학생 논문 여부</span><span data-lang="en">Student paper</span></label>
+          <label for="{{ uid }}-student"><span data-lang="ko">학생 논문 여부</span><span data-lang="en">Student paper</span><span data-lang="fr">Article étudiant</span></label>
           <select id="{{ uid }}-student" name="student">
             <option value="해당 없음">해당 없음 (No)</option>
             {%- if b.kind == "journal" %}
@@ -179,42 +179,42 @@
           </select>
         </div>
         <div class="pb-field pb-field--wide">
-          <label for="{{ uid }}-authors"><span data-lang="ko">저자 전원 (성명·소속, 제1저자·교신저자 표시)</span><span data-lang="en">All authors (name, affiliation; mark first and corresponding author)</span> <b class="pb-req">*</b></label>
+          <label for="{{ uid }}-authors"><span data-lang="ko">저자 전원 (성명·소속, 제1저자·교신저자 표시)</span><span data-lang="en">All authors (name, affiliation; mark first and corresponding author)</span><span data-lang="fr">Tous les auteurs (nom, affiliation ; indiquer le premier auteur et l'auteur correspondant)</span> <b class="pb-req">*</b></label>
           <textarea id="{{ uid }}-authors" name="authors" rows="3" maxlength="2000" required placeholder="홍길동(한국대학교, 제1저자), 김철수(서울대학교), 이영희(한국대학교, 교신저자)"></textarea>
         </div>
       </fieldset>
 
       <fieldset class="pb-fieldset">
-        <legend><span data-lang="ko">첨부 파일</span><span data-lang="en">Files</span></legend>
+        <legend><span data-lang="ko">첨부 파일</span><span data-lang="en">Files</span><span data-lang="fr">Fichiers</span></legend>
         <p class="pb-hint">
           <span data-lang="ko">파일당 최대 {{ cfg.max_file_mb }}MB, 합계 {{ cfg.max_total_mb | default: 25 }}MB. HWP·HWPX·DOCX·PDF.</span>
-          <span data-lang="en">Up to {{ cfg.max_file_mb }} MB per file, {{ cfg.max_total_mb | default: 25 }} MB in total. HWP, HWPX, DOCX, PDF.</span>
+          <span data-lang="en">Up to {{ cfg.max_file_mb }} MB per file, {{ cfg.max_total_mb | default: 25 }} MB in total. HWP, HWPX, DOCX, PDF.</span><span data-lang="fr">Jusqu'à {{ cfg.max_file_mb }} Mo par fichier, {{ cfg.max_total_mb | default: 25 }} Mo au total. HWP, HWPX, DOCX, PDF.</span>
         </p>
         {%- for f in b.files %}
         <div class="pb-field pb-field--wide">
-          <label for="{{ uid }}-file-{{ f.key }}"><span data-lang="ko">{{ f.label_ko }}</span><span data-lang="en">{{ f.label_en }}</span>{% if f.required %} <b class="pb-req">*</b>{% endif %}</label>
+          <label for="{{ uid }}-file-{{ f.key }}"><span data-lang="ko">{{ f.label_ko }}</span><span data-lang="en">{{ f.label_en }}</span><span data-lang="fr">{{ f.label_fr | default: f.label_en }}</span>{% if f.required %} <b class="pb-req">*</b>{% endif %}</label>
           <input id="{{ uid }}-file-{{ f.key }}" name="file_{{ f.key }}" type="file" accept="{{ f.accept }}" data-pb-file="{{ f.key }}" {% if f.required %}required{% endif %}>
         </div>
         {%- endfor %}
       </fieldset>
 
       <fieldset class="pb-fieldset">
-        <legend><span data-lang="ko">기타</span><span data-lang="en">Other</span></legend>
+        <legend><span data-lang="ko">기타</span><span data-lang="en">Other</span><span data-lang="fr">Autre</span></legend>
         <div class="pb-field">
-          <label for="{{ uid }}-prev_id"><span data-lang="ko">기존 접수번호 (수정본 제출 시)</span><span data-lang="en">Previous submission ID (for revisions)</span></label>
+          <label for="{{ uid }}-prev_id"><span data-lang="ko">기존 접수번호 (수정본 제출 시)</span><span data-lang="en">Previous submission ID (for revisions)</span><span data-lang="fr">Identifiant de soumission précédent (pour les révisions)</span></label>
           <input id="{{ uid }}-prev_id" name="prev_id" type="text" maxlength="40" placeholder="{{ b.prefix }}-001">
         </div>
         <div class="pb-field pb-field--wide">
-          <label for="{{ uid }}-memo"><span data-lang="ko">편집위원회에 남길 말</span><span data-lang="en">Note to the editors</span></label>
+          <label for="{{ uid }}-memo"><span data-lang="ko">편집위원회에 남길 말</span><span data-lang="en">Note to the editors</span><span data-lang="fr">Message à la rédaction</span></label>
           <textarea id="{{ uid }}-memo" name="memo" rows="3" maxlength="2000"></textarea>
         </div>
       </fieldset>
 
       <fieldset class="pb-fieldset pb-consents">
-        <legend><span data-lang="ko">동의 및 서약</span><span data-lang="en">Consent &amp; pledges</span></legend>
+        <legend><span data-lang="ko">동의 및 서약</span><span data-lang="en">Consent &amp; pledges</span><span data-lang="fr">Consentement et engagements</span></legend>
 
         <details class="pb-consent-detail">
-          <summary><span data-lang="ko">개인정보 수집·이용 안내 (펼쳐 보기)</span><span data-lang="en">How we use your personal information (expand)</span></summary>
+          <summary><span data-lang="ko">개인정보 수집·이용 안내 (펼쳐 보기)</span><span data-lang="en">How we use your personal information (expand)</span><span data-lang="fr">Utilisation de vos données personnelles (afficher)</span></summary>
           <div data-lang="ko">
             <ul>
               <li><b>수집 항목:</b> 성명, 소속, 직위, 이메일, 연락처, 저자 정보, 제출 파일</li>
@@ -232,18 +232,26 @@
               <li><b>Stored in:</b> the Society's Google Drive and Google Sheets (Google LLC, servers outside Korea)</li>
               <li>You may refuse, but the paper cannot be submitted without consent. See the <a href="{{ '/privacy/' | relative_url }}">Privacy Policy</a>.</li>
             </ul>
+          </div><div data-lang="fr">
+            <ul>
+              <li><b>Données collectées :</b> nom, affiliation, fonction, courriel, téléphone, liste des auteurs, fichiers déposés</li>
+              <li><b>Finalité :</b> réception, évaluation et {% if b.kind == "journal" %}publication{% else %}présentation{% endif %} de l'article, et prise de contact à son sujet</li>
+              <li><b>Durée de conservation :</b> 3 ans après l'évaluation et la {% if b.kind == "journal" %}publication{% else %}présentation{% endif %}, puis suppression</li>
+              <li><b>Lieu de stockage :</b> Google Drive et Google Sheets de la Société (Google LLC, serveurs situés hors de Corée)</li>
+              <li>Vous pouvez refuser, mais l'article ne peut pas être soumis sans votre consentement. Voir la <a href="{{ '/privacy/' | relative_url }}">politique de confidentialité</a>.</li>
+            </ul>
           </div>
         </details>
 
         <label class="pb-check">
           <input type="checkbox" name="consent_privacy" required>
-          <span><span data-lang="ko">개인정보 수집·이용에 동의합니다.</span><span data-lang="en">I consent to the collection and use of my personal information.</span> <b class="pb-req">*</b></span>
+          <span><span data-lang="ko">개인정보 수집·이용에 동의합니다.</span><span data-lang="en">I consent to the collection and use of my personal information.</span><span data-lang="fr">J'accepte la collecte et l'utilisation de mes données personnelles.</span> <b class="pb-req">*</b></span>
         </label>
         <label class="pb-check">
           <input type="checkbox" name="consent_ethics" required>
           <span>
             <span data-lang="ko"><a href="{{ '/assets/files/kspai-copyright-ethics-forms.docx' | relative_url }}" download="KSPAI_저작권이양동의서_윤리서약서.docx">연구윤리 서약서</a>의 서약 사항(연구부정행위 금지, 중복 투고 금지, 정확한 결과 보고, 출처 명기, 정당한 저자 표시, 연구비·이해상충 기재, IRB/IACUC 승인)을 모두 확인하였으며, 학회 <a href="{{ '/journal/#ethics-reg' | relative_url }}">연구윤리규정</a>을 준수할 것을 서약합니다.</span>
-            <span data-lang="en">I have read every item of the <a href="{{ '/assets/files/kspai-copyright-ethics-forms.docx' | relative_url }}" download="KSPAI_저작권이양동의서_윤리서약서.docx">Research Ethics Pledge</a> (no plagiarism, fabrication or falsification; no duplicate submission; accurate reporting; citing sources; honest authorship; disclosing funding and conflicts of interest; IRB/IACUC approval) and pledge to follow the Society's <a href="{{ '/journal/#ethics-reg' | relative_url }}">research ethics rules</a>.</span>
+            <span data-lang="en">I have read every item of the <a href="{{ '/assets/files/kspai-copyright-ethics-forms.docx' | relative_url }}" download="KSPAI_저작권이양동의서_윤리서약서.docx">Research Ethics Pledge</a> (no plagiarism, fabrication or falsification; no duplicate submission; accurate reporting; citing sources; honest authorship; disclosing funding and conflicts of interest; IRB/IACUC approval) and pledge to follow the Society's <a href="{{ '/journal/#ethics-reg' | relative_url }}">research ethics rules</a>.</span><span data-lang="fr">J'ai lu chacun des points de l'<a href="{{ '/assets/files/kspai-copyright-ethics-forms.docx' | relative_url }}" download="KSPAI_저작권이양동의서_윤리서약서.docx">engagement d'éthique de la recherche</a> (pas de plagiat, de fabrication ni de falsification ; pas de double soumission ; résultats exacts ; citation des sources ; signature honnête ; déclaration des financements et des conflits d'intérêts ; approbation IRB/IACUC) et m'engage à respecter les <a href="{{ '/journal/#ethics-reg' | relative_url }}">règles d'éthique de la recherche</a> de la Société.</span>
             <b class="pb-req">*</b>
           </span>
         </label>
@@ -252,7 +260,7 @@
           <input type="checkbox" name="consent_copyright" required>
           <span>
             <span data-lang="ko"><a href="{{ '/assets/files/kspai-copyright-ethics-forms.docx' | relative_url }}" download="KSPAI_저작권이양동의서_윤리서약서.docx">저작권이양동의서</a>의 조건을 이해하였으며, 게재가 확정되면 논문의 저작권을 한국피지컬인공지능학회에 이양하는 데 동의합니다.</span>
-            <span data-lang="en">I have read the <a href="{{ '/assets/files/kspai-copyright-ethics-forms.docx' | relative_url }}" download="KSPAI_저작권이양동의서_윤리서약서.docx">Copyright Transfer Agreement</a> and agree to transfer the paper's copyright to the Korean Society for Physical AI if it is accepted.</span>
+            <span data-lang="en">I have read the <a href="{{ '/assets/files/kspai-copyright-ethics-forms.docx' | relative_url }}" download="KSPAI_저작권이양동의서_윤리서약서.docx">Copyright Transfer Agreement</a> and agree to transfer the paper's copyright to the Korean Society for Physical AI if it is accepted.</span><span data-lang="fr">J'ai lu l'<a href="{{ '/assets/files/kspai-copyright-ethics-forms.docx' | relative_url }}" download="KSPAI_저작권이양동의서_윤리서약서.docx">accord de cession de droits d'auteur</a> et accepte de céder les droits d'auteur de l'article à la Société coréenne d'IA physique s'il est accepté.</span>
             <b class="pb-req">*</b>
           </span>
         </label>
@@ -261,7 +269,7 @@
 
       <div class="pb-actions">
         <button type="submit" class="btn btn-primary" data-pb-submit>
-          <span data-lang="ko">논문 제출하기</span><span data-lang="en">Submit paper</span>
+          <span data-lang="ko">논문 제출하기</span><span data-lang="en">Submit paper</span><span data-lang="fr">Soumettre l'article</span>
         </button>
         <p class="pb-message" data-pb-message role="status" aria-live="polite"></p>
       </div>
@@ -272,28 +280,28 @@
   {%- if has_endpoint %}
   <div class="page-section" id="{{ uid }}-list">
     <h2 class="page-section-title">
-      <span data-lang="ko">접수 현황</span><span data-lang="en">Submissions Received</span>
+      <span data-lang="ko">접수 현황</span><span data-lang="en">Submissions Received</span><span data-lang="fr">Soumissions reçues</span>
       <span class="pb-count mono" data-pb-count></span>
     </h2>
     <p class="pb-hint">
       <span data-lang="ko">논문 제목과 투고자 정보는 비공개입니다. 접수번호와 접수일로 본인의 접수 여부를 확인하십시오.</span>
-      <span data-lang="en">Titles and names are private. Use your submission ID and date to confirm your entry.</span>
+      <span data-lang="en">Titles and names are private. Use your submission ID and date to confirm your entry.</span><span data-lang="fr">Les titres et les noms restent privés. Utilisez votre identifiant de soumission et la date pour vérifier votre dépôt.</span>
     </p>
     <div class="fee-table-wrapper">
       <table class="fee-table pb-table">
         <thead>
           <tr>
-            <th scope="col"><span data-lang="ko">접수번호</span><span data-lang="en">ID</span></th>
-            <th scope="col"><span data-lang="ko">분야</span><span data-lang="en">Track</span></th>
-            <th scope="col"><span data-lang="ko">논문 제목</span><span data-lang="en">Title</span></th>
-            <th scope="col"><span data-lang="ko">투고자</span><span data-lang="en">Submitter</span></th>
-            <th scope="col"><span data-lang="ko">접수일</span><span data-lang="en">Date</span></th>
-            {%- if b.rounds.size > 1 %}<th scope="col"><span data-lang="ko">차수</span><span data-lang="en">Round</span></th>{% endif %}
-            <th scope="col"><span data-lang="ko">첨부</span><span data-lang="en">Files</span></th>
+            <th scope="col"><span data-lang="ko">접수번호</span><span data-lang="en">ID</span><span data-lang="fr">ID</span></th>
+            <th scope="col"><span data-lang="ko">분야</span><span data-lang="en">Track</span><span data-lang="fr">Thématique</span></th>
+            <th scope="col"><span data-lang="ko">논문 제목</span><span data-lang="en">Title</span><span data-lang="fr">Titre</span></th>
+            <th scope="col"><span data-lang="ko">투고자</span><span data-lang="en">Submitter</span><span data-lang="fr">Auteur</span></th>
+            <th scope="col"><span data-lang="ko">접수일</span><span data-lang="en">Date</span><span data-lang="fr">Date</span></th>
+            {%- if b.rounds.size > 1 %}<th scope="col"><span data-lang="ko">차수</span><span data-lang="en">Round</span><span data-lang="fr">Tour</span></th>{% endif %}
+            <th scope="col"><span data-lang="ko">첨부</span><span data-lang="en">Files</span><span data-lang="fr">Fichiers</span></th>
           </tr>
         </thead>
         <tbody data-pb-rows data-show-round="{% if b.rounds.size > 1 %}1{% endif %}">
-          <tr><td colspan="7"><span data-lang="ko">불러오는 중…</span><span data-lang="en">Loading…</span></td></tr>
+          <tr><td colspan="7"><span data-lang="ko">불러오는 중…</span><span data-lang="en">Loading…</span><span data-lang="fr">Chargement…</span></td></tr>
         </tbody>
       </table>
     </div>

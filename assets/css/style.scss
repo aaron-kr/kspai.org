@@ -311,11 +311,18 @@ body {
 /* Footer copy */
 .footer-logo-name { font-family: var(--font-title-en); }
 
-/* lang-aware spans: .js will toggle these */
-[data-lang="en"] { display: none; }
+/* lang-aware spans: .js will toggle these.
+   ko is the default. en and fr are hidden until <html lang> selects them.
+   French is partial: where an en element has no fr sibling right after it,
+   the en text stays visible (English fallback). */
+[data-lang="en"], [data-lang="fr"] { display: none; }
 [data-lang="ko"] { display: inline; }
 [data-theme][lang="en"] [data-lang="en"] { display: inline; }
 [data-theme][lang="en"] [data-lang="ko"] { display: none; }
+[data-theme][lang="fr"] [data-lang="ko"] { display: none; }
+[data-theme][lang="fr"] [data-lang="en"],
+[data-theme][lang="fr"] [data-lang="fr"] { display: inline; }
+[data-theme][lang="fr"] [data-lang="en"]:has(+ [data-lang="fr"]) { display: none; }
 
 /* ── ANIMATED BG GRID ── */
 .bg-grid {
@@ -465,6 +472,8 @@ nav .container {
   cursor: pointer; transition: all 0.2s;
 }
 .lang-toggle:hover { border-color: var(--accent-blue); color: var(--accent-blue); }
+select.lang-toggle { appearance: none; -webkit-appearance: none; font: inherit; font-size: 13px; text-align: center; }
+select.lang-toggle option { color: #1a1a1a; background: #ffffff; }
 
 .theme-toggle {
   width: 36px; height: 36px; border-radius: 50%;
@@ -2456,6 +2465,10 @@ footer {
 [data-theme][lang="en"] .post-body > div[data-lang="en"] { display: block; }
 [data-theme][lang="en"] .conf-prose > div[data-lang="ko"],
 [data-theme][lang="en"] .post-body > div[data-lang="ko"] { display: none; }
+[data-theme][lang="fr"] .conf-prose > div[data-lang="fr"],
+[data-theme][lang="fr"] .post-body > div[data-lang="fr"],
+[data-theme][lang="fr"] .conf-prose > div[data-lang="en"]:not(:has(+ [data-lang="fr"])),
+[data-theme][lang="fr"] .post-body > div[data-lang="en"]:not(:has(+ [data-lang="fr"])) { display: block; }
 .post-body img { max-width: 100%; height: auto; border-radius: var(--radius-lg); }
 .conf-prose-sign { text-align: right; }
 .conf-program-table td { text-align: left; vertical-align: top; line-height: 1.7; }
@@ -3824,6 +3837,8 @@ a.post-nav-link:hover { color: var(--accent-text); }
 .pb-consent-detail ul { margin: 8px 0 0; padding-left: 18px; }
 [data-theme][lang="en"] .pb-consent-detail > div[data-lang="en"] { display: block; }
 [data-theme][lang="en"] .pb-consent-detail > div[data-lang="ko"] { display: none; }
+[data-theme][lang="fr"] .pb-consent-detail > div[data-lang="fr"],
+[data-theme][lang="fr"] .pb-consent-detail > div[data-lang="en"]:not(:has(+ [data-lang="fr"])) { display: block; }
 .pb-consent-detail > div[data-lang="ko"] { display: block; }
 .pb-check { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: var(--text-body); line-height: 1.6; cursor: pointer; }
 .pb-check input { width: 18px; height: 18px; margin-top: 3px; flex-shrink: 0; accent-color: var(--accent-secondary); }

@@ -6,11 +6,11 @@
 
       <span class="site-banner-message">
         <span data-lang="ko">{{ site.data.banner.message_ko }}</span>
-        <span data-lang="en">{{ site.data.banner.message_en }}</span>
+        <span data-lang="en">{{ site.data.banner.message_en }}</span><span data-lang="fr">{{ site.data.banner.message_fr | default: site.data.banner.message_en }}</span>
         {% if site.data.banner.link_url %}
         <a href="{{ site.data.banner.link_url | relative_url }}" class="site-banner-link">
           <span data-lang="ko">{{ site.data.banner.link_label_ko }}</span>
-          <span data-lang="en">{{ site.data.banner.link_label_en }}</span>
+          <span data-lang="en">{{ site.data.banner.link_label_en }}</span><span data-lang="fr">{{ site.data.banner.link_label_fr | default: site.data.banner.link_label_en }}</span>
         </a>
         {% endif %}
       </span>
@@ -18,7 +18,7 @@
       <div class="site-banner-controls">
         <button class="site-banner-dismiss" onclick="dismissBanner('today')" title="오늘 하루 보지 않기 / Hide for today">
           <span data-lang="ko">오늘 하루 보지 않기</span>
-          <span data-lang="en">Hide today</span>
+          <span data-lang="en">Hide today</span><span data-lang="fr">Masquer aujourd'hui</span>
         </button>
         <button class="site-banner-dismiss site-banner-dismiss--forever" onclick="dismissBanner('forever')" aria-label="배너 닫기 / Close banner">
           ✕

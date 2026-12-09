@@ -8,7 +8,7 @@
       </div>
       <a href="{{ '/gallery/' | relative_url }}" class="section-link">
         <span data-lang="ko">전체 보기 →</span>
-        <span data-lang="en">View all →</span>
+        <span data-lang="en">View all →</span><span data-lang="fr">Tout voir →</span>
       </a>
     </div>
 
@@ -26,7 +26,7 @@
         <div class="gallery-item-caption">
           <span class="gallery-item-title">
             <span data-lang="ko">{{ album.title_ko }}</span>
-            <span data-lang="en">{{ album.title_en }}</span>
+            <span data-lang="en">{{ album.title_en }}</span><span data-lang="fr">{{ album.title_fr | default: album.title_en }}</span>
           </span>
           <span class="gallery-item-date">{{ album.date }}</span>
         </div>
@@ -44,7 +44,7 @@
       </div>
       <p class="gallery-coming-soon-text">
         <span data-lang="ko">첫 번째 학술대회 이후 사진을 공유할 예정입니다.</span>
-        <span data-lang="en">Photos will be shared following our first academic conference.</span>
+        <span data-lang="en">Photos will be shared following our first academic conference.</span><span data-lang="fr">Les photos seront partagées après notre premier congrès scientifique.</span>
       </p>
     </div>
     {% endif %}

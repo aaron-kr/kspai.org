@@ -7,17 +7,17 @@
 <div class="conf-key-dates">
   <p class="meta-label" style="margin-bottom: 10px;">
     <span data-lang="ko">주요 일정</span>
-    <span data-lang="en">Key Dates</span>
+    <span data-lang="en">Key Dates</span><span data-lang="fr">Dates clés</span>
   </p>
   {% for kd in c.key_dates %}
   <div class="conf-key-date-row">
     <span class="conf-key-date-label">
       <span data-lang="ko">{{ kd.label_ko }}</span>
-      <span data-lang="en">{{ kd.label_en }}</span>
+      <span data-lang="en">{{ kd.label_en }}</span><span data-lang="fr">{{ kd.label_fr | default: kd.label_en }}</span>
     </span>
     <span class="conf-key-date-value mono {% if kd.status == 'confirmed' %}conf-key-date--confirmed{% endif %}">
       <span data-lang="ko">{{ kd.date_ko }}</span>
-      <span data-lang="en">{{ kd.date_en }}</span>
+      <span data-lang="en">{{ kd.date_en }}</span><span data-lang="fr">{{ kd.date_fr | default: kd.date_en }}</span>
     </span>
   </div>
   {% endfor %}

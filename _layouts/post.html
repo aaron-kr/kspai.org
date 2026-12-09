@@ -16,15 +16,15 @@ layout: default
     <div class="page-hero-inner">
       <span class="news-tag {{ page.tag_class }} page-hero-tag">
         <span data-lang="ko">{{ page.tag_ko }}</span>
-        <span data-lang="en">{{ page.tag_en }}</span>
+        <span data-lang="en">{{ page.tag_en }}</span><span data-lang="fr">{{ page.tag_fr | default: page.tag_en }}</span>
       </span>
       <h1 class="page-hero-title post-hero-title">
         <span data-lang="ko">{{ page.title_ko | default: page.title }}</span>
-        <span data-lang="en">{{ page.title_en | default: page.title }}</span>
+        <span data-lang="en">{{ page.title_en | default: page.title }}</span><span data-lang="fr">{{ page.title_fr | default: page.title_en | default: page.title }}</span>
       </h1>
       <p class="page-hero-subtitle post-hero-date">
         <a href="{{ '/news/' | relative_url }}">
-          <span data-lang="ko">소식</span><span data-lang="en">News</span>
+          <span data-lang="ko">소식</span><span data-lang="en">News</span><span data-lang="fr">Actualités</span>
         </a>
         · <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%Y.%m.%d" }}</time>
       </p>
@@ -44,20 +44,20 @@ layout: default
           <dl class="post-facts">
             {% if page.event.date_ko %}
             <div>
-              <dt><span data-lang="ko">일시</span><span data-lang="en">When</span></dt>
-              <dd><span data-lang="ko">{{ page.event.date_ko }}</span><span data-lang="en">{{ page.event.date_en }}</span></dd>
+              <dt><span data-lang="ko">일시</span><span data-lang="en">When</span><span data-lang="fr">Quand</span></dt>
+              <dd><span data-lang="ko">{{ page.event.date_ko }}</span><span data-lang="en">{{ page.event.date_en }}</span><span data-lang="fr">{{ page.event.date_fr | default: page.event.date_en }}</span></dd>
             </div>
             {% endif %}
             {% if page.event.venue_ko %}
             <div>
-              <dt><span data-lang="ko">장소</span><span data-lang="en">Where</span></dt>
-              <dd><span data-lang="ko">{{ page.event.venue_ko }}</span><span data-lang="en">{{ page.event.venue_en }}</span></dd>
+              <dt><span data-lang="ko">장소</span><span data-lang="en">Where</span><span data-lang="fr">Où</span></dt>
+              <dd><span data-lang="ko">{{ page.event.venue_ko }}</span><span data-lang="en">{{ page.event.venue_en }}</span><span data-lang="fr">{{ page.event.venue_fr | default: page.event.venue_en }}</span></dd>
             </div>
             {% endif %}
             {% if page.event.contact_ko %}
             <div>
-              <dt><span data-lang="ko">문의</span><span data-lang="en">Contact</span></dt>
-              <dd><span data-lang="ko">{{ page.event.contact_ko }}</span><span data-lang="en">{{ page.event.contact_en }}</span></dd>
+              <dt><span data-lang="ko">문의</span><span data-lang="en">Contact</span><span data-lang="fr">Contact</span></dt>
+              <dd><span data-lang="ko">{{ page.event.contact_ko }}</span><span data-lang="en">{{ page.event.contact_en }}</span><span data-lang="fr">{{ page.event.contact_fr | default: page.event.contact_en }}</span></dd>
             </div>
             {% endif %}
           </dl>
@@ -68,7 +68,7 @@ layout: default
             {% for link in page.links %}
             <a href="{{ link.url | relative_url }}" class="btn {% if link.style == 'outline' %}btn-outline{% else %}btn-primary{% endif %}"{% if link.external %} target="_blank" rel="noopener"{% endif %}>
               <span data-lang="ko">{{ link.label_ko }}</span>
-              <span data-lang="en">{{ link.label_en }}</span>
+              <span data-lang="en">{{ link.label_en }}</span><span data-lang="fr">{{ link.label_fr | default: link.label_en }}</span>
             </a>
             {% endfor %}
           </div>
@@ -95,7 +95,7 @@ layout: default
         <a href="{{ page.next.url | relative_url }}" class="post-nav-link">
           <span class="post-nav-label mono">
             <span data-lang="ko">▲ 다음글</span>
-            <span data-lang="en">▲ Newer</span>
+            <span data-lang="en">▲ Newer</span><span data-lang="fr">▲ Plus récent</span>
           </span>
           <span class="post-nav-title">
             <span data-lang="ko">{{ page.next.title_ko | default: page.next.title }}</span>
@@ -106,11 +106,11 @@ layout: default
         <span class="post-nav-link post-nav-link--disabled">
           <span class="post-nav-label mono">
             <span data-lang="ko">▲ 다음글</span>
-            <span data-lang="en">▲ Newer</span>
+            <span data-lang="en">▲ Newer</span><span data-lang="fr">▲ Plus récent</span>
           </span>
           <span class="post-nav-title">
             <span data-lang="ko">최신 게시물입니다.</span>
-            <span data-lang="en">This is the latest post.</span>
+            <span data-lang="en">This is the latest post.</span><span data-lang="fr">Ceci est l'article le plus récent.</span>
           </span>
         </span>
         {% endif %}
@@ -120,7 +120,7 @@ layout: default
         <a href="{{ page.previous.url | relative_url }}" class="post-nav-link">
           <span class="post-nav-label mono">
             <span data-lang="ko">▼ 이전글</span>
-            <span data-lang="en">▼ Older</span>
+            <span data-lang="en">▼ Older</span><span data-lang="fr">▼ Plus ancien</span>
           </span>
           <span class="post-nav-title">
             <span data-lang="ko">{{ page.previous.title_ko | default: page.previous.title }}</span>
@@ -131,11 +131,11 @@ layout: default
         <span class="post-nav-link post-nav-link--disabled">
           <span class="post-nav-label mono">
             <span data-lang="ko">▼ 이전글</span>
-            <span data-lang="en">▼ Older</span>
+            <span data-lang="en">▼ Older</span><span data-lang="fr">▼ Plus ancien</span>
           </span>
           <span class="post-nav-title">
             <span data-lang="ko">첫 번째 게시물입니다.</span>
-            <span data-lang="en">This is the oldest post.</span>
+            <span data-lang="en">This is the oldest post.</span><span data-lang="fr">Ceci est l'article le plus ancien.</span>
           </span>
         </span>
         {% endif %}
@@ -145,7 +145,7 @@ layout: default
     <div class="post-nav-actions">
       <a href="{{ '/news/' | relative_url }}" class="btn btn-outline">
         <span data-lang="ko">목록</span>
-        <span data-lang="en">All Posts</span>
+        <span data-lang="en">All Posts</span><span data-lang="fr">Tous les articles</span>
       </a>
     </div>
 

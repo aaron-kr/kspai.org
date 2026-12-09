@@ -41,7 +41,7 @@ Two sister Korean academic organizations share one website:
 - **한국피지컬인공지능학회** (Korean Society for Physical AI, KSPAI) — `kspai.org`. These are the official names (the logo is designed around them): not "Korean Society for Physical Artificial Intelligence" (tried and reverted 2026-11-24 as too long), not "…of Physical…", not 한국피지컬AI학회.
 - **한국피지컬인공지능교육연구소** (Korean Institute of Physical AI Education & Research)
 
-The site is fully bilingual (Korean/English), built with Jekyll, hosted on GitHub Pages at `https://github.com/aaron-kr/kspai.org` (originally named `physical-ai-home`).
+The site is fully bilingual (Korean/English), with partial French (since 2026-12-09; untranslated content shows English), built with Jekyll, hosted on GitHub Pages at `https://github.com/aaron-kr/kspai.org` (originally named `physical-ai-home`).
 
 **Change history lives in `CHANGELOG.md`** — add a dated entry for every change you make. Future CMS/architecture options are in `ARCHITECTURE-OPTIONS.md`.
 
@@ -90,7 +90,14 @@ CSS toggles visibility based on `<html lang="ko|en">` set by JS. Used in `_inclu
 ```
 JS replaces `textContent` from the `translations` dict in `lang.js`. Used for UI chrome. For HTML content (with `<br>` or `<span>` inside), add `data-i18n-html` attribute — JS uses `innerHTML` instead.
 
-Language preference: `localStorage('kspai-lang')`. Default: `'ko'`.
+**3. French (partial, since 2026-12-09).** The nav has a KO / EN / FR `select`. French covers only the core pages (home, about, journal, submit + both boards, contact), the banner, nav/footer and the 2027 winter conference; the owner chose "everything else defaults to English". Mechanics:
+- A `data-lang="fr"` element sits right after its `data-lang="en"` sibling. In French mode CSS shows English everywhere **except** when a French sibling follows (`[data-lang="en"]:has(+ [data-lang="fr"])`), so missing French falls back to English automatically. Keep the fr element immediately after the en one.
+- YAML: add a `*_fr` field next to `*_en` (`fr:` next to `en:` in lists). Templates print the fr field with a Liquid `default` filter falling back to the en field, so a blank `*_fr` is fine.
+- `lang.js`: add `fr:` to a key; keys without it show `en`. `LANGS` lists the allowed codes.
+- To translate more pages or add a language (es/de/ru): `scripts/i18n/add_lang_spans.py` (extract → fill JSON → apply), then CSS rules, nav `option` and `LANGS`. Liquid-logic blocks need a hand-written sibling.
+- New Korean/English content does **not** need French unless it is on a core page; on core pages add French too.
+
+Language preference: `localStorage('kspai-lang')` (`ko`, `en` or `fr`). Default: `'ko'`.
 Theme preference: `localStorage('kspai-theme')`. Default: `'light'`.
 
 Anti-flash script lives inline in `_includes/head.html` — it applies saved theme and lang before the page renders, preventing a flash of wrong theme/language.
@@ -369,6 +376,7 @@ When using Claude Code or any AI assistant on this codebase:
 - **Content is data-driven** — news items as `_posts/*.md`, research areas via `_data/research.yml`, nav via `_data/nav.yml`, officers via `_data/officers.yml`, conferences via `_data/conferences.yml`. Rarely need to touch HTML templates for content updates.
 - **Every content item is bilingual** — paired `*_ko` / `*_en` fields in YAML, paired `data-lang` spans in HTML. When the owner pastes Korean-only info, write the English yourself (look up official names) — don't leave English blank.
 - **Partner events** (conferences run by another organization that KSPAI co-hosts or promotes) use `partner_event: true` in `_data/conferences.yml`. Don't show KSPAI paper-submission CTAs for them.
+- **French on core pages:** when editing a core page (home, about, journal, submit, contact, the current conference) add a `data-lang="fr"` sibling or `*_fr` field as well; elsewhere English fallback is intended.
 - **Block-level bilingual text:** `[data-lang]` is `display: inline` globally. For whole paragraphs use a `div` with `data-lang` inside `.conf-prose` or `.post-body`, which have block overrides.
 - **Log every change in `CHANGELOG.md`.**
 - **Keep CSS lean:** before deleting a template block, check whether its classes become unused (`style.scss` had 0 unused classes as of 2026-10-29). Reuse the conference/officer includes instead of copying markup.

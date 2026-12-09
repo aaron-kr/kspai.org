@@ -4,7 +4,7 @@
   {% for area in site.data.research %}
   <span class="scope-tag">
     <span data-lang="ko">{% if include.show_emoji %}{{ area.emoji }} {% endif %}{{ area.scope_tag_ko }}</span>
-    <span data-lang="en">{% if include.show_emoji %}{{ area.emoji }} {% endif %}{{ area.scope_tag_en }}</span>
+    <span data-lang="en">{% if include.show_emoji %}{{ area.emoji }} {% endif %}{{ area.scope_tag_en }}</span><span data-lang="fr">{% if include.show_emoji %}{{ area.emoji }} {% endif %}{{ area.scope_tag_fr | default: area.scope_tag_en }}</span>
   </span>
   {% endfor %}
 </div>

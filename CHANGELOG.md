@@ -9,6 +9,20 @@ Dates are commit dates (KST). Entries before 2026-10-29 were reconstructed from 
 
 ---
 
+## 2026-12-09
+
+### Features
+- **French (FR), partial:** a third language next to KO/EN, asked for by a society officer. The nav KO/EN button is now a KO / EN / FR picker (a `select`, `_includes/nav.html`). French covers the home page, `/about/`, `/journal/`, `/submit/` (and both submission boards), `/contact/`, the site banner, the nav and footer, and the 2027 Winter Conference page. Every other page shows **English** when French is selected.
+- How the fallback works: `style.scss` shows `data-lang="fr"` elements in French mode and hides an English element only when a French sibling follows it (CSS `:has()`). YAML-driven text uses a `*_fr` field that defaults to the `*_en` one. `lang.js` keys without `fr` fall back to `en`. `paper-board.js` messages (alerts, validation) are ko/en only, so French readers get English.
+- French data: `title_fr`/`subtitle_fr` front matter on the core pages; `*_fr` fields in `banner.yml`, `nav.yml`, `paper_boards.yml`, `research.yml` and the `2027-winter` entry of `conferences.yml` (topics and awards take `fr:`).
+- Layout titles (`page-hero.html`, `page.html`, `post.html`) take `title_fr` and fall back to `title_en`.
+
+### Tooling / Docs
+- `scripts/i18n/add_lang_spans.py` adds any language code next to the English spans from a JSON string table (`scripts/i18n/fr-strings.json` holds the 338 French strings). Use it for Spanish, German or Russian later; see its docstring for the CSS/nav/`lang.js` steps.
+- `CLAUDE.md`: the bilingual section now describes the KO/EN/FR system and the English fallback.
+
+---
+
 ## 2026-11-24
 
 ### Content

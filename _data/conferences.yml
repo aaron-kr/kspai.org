@@ -17,45 +17,58 @@ upcoming:
   - id: "2027-winter"
     title_ko: "2027년 동계학술대회"
     title_en: "2027 Winter Conference"
+    title_fr: "Congrès d'hiver 2027"
     subtitle_ko: "한국피지컬인공지능학회·삶의질정보학회 공동학술대회"
     subtitle_en: "Joint Conference of KSPAI and the Korea Quality of Life Information Society"
+    subtitle_fr: "Congrès conjoint de la KSPAI et de la Korea Quality of Life Information Society (KLife)"
     status: "cfp-open"            # upcoming | cfp-open | registration-open | closed
 
     # ── Dates ──
     date_ko: "2027-01-28 ~ 29"
     date_en: "January 28–29, 2027"
+    date_fr: "28–29 janvier 2027"
     date_from: "2027-01-28"
     date_to: "2027-01-29"
 
     # ── Location ──
     venue_ko: "전주교육대학교 교사교육센터"
     venue_en: "Teacher Education Center, Jeonju National University of Education"
+    venue_fr: "Teacher Education Center, Jeonju National University of Education"
     city_ko: "전주"
     city_en: "Jeonju, Korea"
+    city_fr: "Jeonju, Corée du Sud"
     map_url: ""
 
     # ── Formats ──
     formats_ko: "구두 발표 · 포스터 발표 · 패들렛 발표 (온라인/현장)"
     formats_en: "Oral · Poster · Padlet Presentations (online/on-site)"
+    formats_fr: "Communications orales · posters · Padlet (en ligne/sur place)"
     oral_time_ko: "구두 발표: 15분 발표 + 5분 질의응답"
     oral_time_en: "Oral: 15 min presentation + 5 min Q&A"
+    oral_time_fr: "Oral : 15 min de présentation + 5 min de questions"
 
     # ── Key Dates (from the CFP poster v2.2, Nov 2026) ──
     key_dates:
       - label_ko: "발표문 접수"
         label_en: "Paper Submission"
+        label_fr: "Soumission des articles"
         date_ko: "2026-12-01 (화) ~ 12-31 (목) 23:59"
         date_en: "Dec 1 – Dec 31, 2026, 23:59 KST"
+        date_fr: "1er – 31 déc. 2026, 23 h 59 (heure de Corée)"
         status: "confirmed"
       - label_ko: "사전등록 마감"
         label_en: "Early Registration Deadline"
+        label_fr: "Fin de l'inscription anticipée"
         date_ko: "2027-01-22"
         date_en: "January 22, 2027"
+        date_fr: "22 janvier 2027"
         status: "confirmed"
       - label_ko: "학술대회"
         label_en: "Conference"
+        label_fr: "Congrès"
         date_ko: "2027-01-28 (목) ~ 29 (금)"
         date_en: "Thu–Fri, January 28–29, 2027"
+        date_fr: "Jeu.–ven. 28–29 janvier 2027"
         status: "confirmed"
 
     # ── Description ──
@@ -68,40 +81,53 @@ upcoming:
       Society together with Jeonju National University of Education. Held over two days at the university's
       Teacher Education Center, with online and on-site oral, poster, and Padlet presentations.
       Papers are accepted from December 1 to 31, 2026.
+    description_fr: "Le 2e congrès conjoint KSPAI–KLife, organisé par la KSPAI et la Korea Quality of Life Information Society avec la Jeonju National University of Education. Il se tient sur deux jours au Teacher Education Center de l'université, avec des communications orales, des posters et des présentations Padlet, en ligne et sur place. Les articles sont acceptés du 1er au 31 décembre 2026."
 
     # ── Topics (KSPAI tracks — KLife tracks are listed on the conference page) ──
     topics:
       - ko: "피지컬AI 윤리및인문학"
         en: "Physical AI Ethics & Humanities"
+        fr: "Éthique et sciences humaines de l'IA physique"
       - ko: "피지컬AI 교육"
         en: "Physical AI Education"
+        fr: "Enseignement de l'IA physique"
       - ko: "피지컬AI 융합및창업"
         en: "Physical AI Convergence & Entrepreneurship"
+        fr: "Convergence et entrepreneuriat en IA physique"
       - ko: "피지컬AI 비전및인식"
         en: "Physical AI Vision & Perception"
+        fr: "Vision et perception en IA physique"
       - ko: "피지컬AI 시스템"
         en: "Physical AI Systems"
+        fr: "Systèmes d'IA physique"
       - ko: "피지컬AI 국방및무기시스템"
         en: "Physical AI Defense & Weapon Systems"
+        fr: "IA physique pour la défense et les systèmes d'armes"
       - ko: "피지컬AI 보건의료"
         en: "Physical AI Healthcare"
+        fr: "IA physique pour la santé"
 
     # ── Awards ──
     awards:
       - ko: "학술대상"
         en: "Academic Grand Prize"
+        fr: "Grand prix académique"
       - ko: "연구대상"
         en: "Research Grand Prize"
+        fr: "Grand prix de la recherche"
       - ko: "최우수상"
         en: "Grand Award"
+        fr: "Grand prix"
       - ko: "학생 우수상"
         en: "Student Excellence Award"
+        fr: "Prix d'excellence étudiant"
 
     # ── Registration / Fees ──
     registration_open: false
     registration_link: ""
     fee_note_ko: "사전등록 마감은 2027년 1월 22일입니다. 등록비와 계좌는 위 '등록비 안내'를 참고하십시오. 등록 신청 방법은 추후 공지됩니다."
     fee_note_en: "Early registration closes January 22, 2027. See Registration Fees above for amounts and bank accounts. How to register will be announced."
+    fee_note_fr: "L'inscription anticipée se termine le 22 janvier 2027. Voir les frais d'inscription ci-dessus pour les montants et les comptes bancaires. Les modalités d'inscription seront annoncées."
 
     # ── Links ──
     submit_link: "/submit/conference/"
@@ -113,6 +139,7 @@ upcoming:
     poster: "/assets/images/conferences/2027-kspai/2027-winter-poster.jpg"
     poster_alt_ko: "2027년 한국피지컬인공지능학회-삶의질정보학회 공동학술대회 논문모집 포스터 — 2027년 1월 28~29일, 전주교육대학교 교사교육센터"
     poster_alt_en: "Call for papers poster, The 2nd KSPAI-KLife Joint Conference 2027 — January 28–29, 2027, Teacher Education Center, Jeonju National University of Education"
+    poster_alt_fr: "Affiche de l'appel à communications, 2e congrès conjoint KSPAI-KLife 2027 — 28–29 janvier 2027, Teacher Education Center, Jeonju National University of Education"
     has_poster: true
 
     # ── Co-organizers ──

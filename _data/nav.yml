@@ -14,74 +14,94 @@
 
 - title_ko: "소개"
   title_en: "About"
+  title_fr: "À propos"
   i18n: "nav.about"
   items:
     - title_ko: "학회소개"
       title_en: "About KSPAI"
+      title_fr: "À propos de la KSPAI"
       url: /about/
     - title_ko: "임원진"
       title_en: "Officers"
+      title_fr: "Bureau"
       url: /officers/
     - title_ko: "정관"
       title_en: "Bylaws"
+      title_fr: "Statuts"
       url: /bylaws/
 
 - title_ko: "연구분야"
   title_en: "Research"
+  title_fr: "Recherche"
   i18n: "nav.research"
   url: /research/
 
 - title_ko: "학술활동"
   title_en: "Academic"
+  title_fr: "Activités"
   i18n: "nav.academic"
   items:
     - title_ko: "학술대회"
       title_en: "Conferences"
+      title_fr: "Congrès"
       url: /conferences/
     - title_ko: "논문투고"
       title_en: "Submit a Paper"
+      title_fr: "Soumettre un article"
       url: /submit/
     - title_ko: "창간호 논문 모집"
       title_en: "Inaugural Issue CFP"
+      title_fr: "Appel — premier numéro"
       url: /submit/inaugural/
     - title_ko: "학술대회 논문 투고"
       title_en: "Conference Submission"
+      title_fr: "Soumission au congrès"
       url: /submit/conference/
     - divider: true
     - title_ko: "학회지"
       title_en: "Journal"
+      title_fr: "Revue"
       url: /journal/
     - title_ko: "세미나"
       title_en: "Seminars"
+      title_fr: "Séminaires"
       url: /seminars/
 
 - title_ko: "소식"
   title_en: "News"
+  title_fr: "Actualités"
   i18n: "nav.news"
   url: /news/
 
 - title_ko: "자료"
   title_en: "Resources"
+  title_fr: "Ressources"
   i18n: "nav.resources"
   items:
     - title_ko: "자료실"
       title_en: "Downloads"
+      title_fr: "Téléchargements"
       url: /resources/
     - title_ko: "갤러리"
       title_en: "Gallery"
+      title_fr: "Galerie"
       url: /gallery/
 
 - title_ko: "참여"
   title_en: "Participate"
+  title_fr: "Participer"
   i18n: "nav.participate"
   items:
     - title_ko: "회원가입"
       title_en: "Membership"
+      title_fr: "Adhésion"
       url: /join/
     - title_ko: "문의하기"
       title_en: "Contact"
+      title_fr: "Contact"
       url: /contact/
     - divider: true
     - title_ko: "개인정보처리방침"
       title_en: "Privacy Policy"
+      title_fr: "Politique de confidentialité"
       url: /privacy/

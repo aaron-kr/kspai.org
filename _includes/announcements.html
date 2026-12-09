@@ -19,11 +19,11 @@
       <div class="announcements-header">
         <span class="announcements-label mono" aria-hidden="true">
           <span data-lang="ko">공지사항</span>
-          <span data-lang="en">NOTICE</span>
+          <span data-lang="en">NOTICE</span><span data-lang="fr">AVIS</span>
         </span>
         <a href="{{ '/news/' | relative_url }}" class="announcements-more-link">
           <span data-lang="ko">더 보기 →</span>
-          <span data-lang="en">All news →</span>
+          <span data-lang="en">All news →</span><span data-lang="fr">Toutes les actualités →</span>
         </a>
       </div>
 
@@ -34,17 +34,17 @@
         <li class="announcement-item">
           <span class="announcement-tag {{ post.tag_class }}">
             <span data-lang="ko">{{ post.tag_ko }}</span>
-            <span data-lang="en">{{ post.tag_en }}</span>
+            <span data-lang="en">{{ post.tag_en }}</span><span data-lang="fr">{{ post.tag_fr | default: post.tag_en }}</span>
           </span>
           <span class="announcement-title">
             <a href="{{ post.url | relative_url }}">
               <span data-lang="ko">{{ post.title_ko }}</span>
-              <span data-lang="en">{{ post.title_en }}</span>
+              <span data-lang="en">{{ post.title_en }}</span><span data-lang="fr">{{ post.title_fr | default: post.title_en }}</span>
             </a>
           </span>
           <span class="announcement-date mono">
             <span data-lang="ko">{{ post.date_display_ko }}</span>
-            <span data-lang="en">{{ post.date_display_en }}</span>
+            <span data-lang="en">{{ post.date_display_en }}</span><span data-lang="fr">{{ post.date_display_fr | default: post.date_display_en }}</span>
           </span>
         </li>
         {% endfor %}

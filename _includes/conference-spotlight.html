@@ -15,54 +15,54 @@
         <p class="conf-spotlight-label mono">
           {% if conf.partner_event %}
           <span data-lang="ko">협력 학술대회</span>
-          <span data-lang="en">Partner Conference</span>
+          <span data-lang="en">Partner Conference</span><span data-lang="fr">Congrès partenaire</span>
           {% else %}
           <span data-lang="ko">예정 학술대회</span>
-          <span data-lang="en">Upcoming Conference</span>
+          <span data-lang="en">Upcoming Conference</span><span data-lang="fr">Prochain congrès</span>
           {% endif %}
         </p>
 
         <h2 class="conf-spotlight-title">
           <span data-lang="ko">{{ conf.title_ko }}</span>
-          <span data-lang="en">{{ conf.title_en }}</span>
+          <span data-lang="en">{{ conf.title_en }}</span><span data-lang="fr">{{ conf.title_fr | default: conf.title_en }}</span>
         </h2>
 
         <p class="conf-spotlight-subtitle">
           <span data-lang="ko">{{ conf.subtitle_ko }}</span>
-          <span data-lang="en">{{ conf.subtitle_en }}</span>
+          <span data-lang="en">{{ conf.subtitle_en }}</span><span data-lang="fr">{{ conf.subtitle_fr | default: conf.subtitle_en }}</span>
         </p>
 
         <p class="conf-spotlight-desc">
           <span data-lang="ko">{{ conf.description_ko }}</span>
-          <span data-lang="en">{{ conf.description_en }}</span>
+          <span data-lang="en">{{ conf.description_en }}</span><span data-lang="fr">{{ conf.description_fr | default: conf.description_en }}</span>
         </p>
 
         <div class="conf-spotlight-meta">
           <div class="conf-spotlight-meta-item">
             <span class="conf-spotlight-meta-label">
-              <span data-lang="ko">일시</span><span data-lang="en">Date</span>
+              <span data-lang="ko">일시</span><span data-lang="en">Date</span><span data-lang="fr">Date</span>
             </span>
             <span class="conf-spotlight-meta-value">
               <span data-lang="ko">{{ conf.date_ko }}</span>
-              <span data-lang="en">{{ conf.date_en }}</span>
+              <span data-lang="en">{{ conf.date_en }}</span><span data-lang="fr">{{ conf.date_fr | default: conf.date_en }}</span>
             </span>
           </div>
           <div class="conf-spotlight-meta-item">
             <span class="conf-spotlight-meta-label">
-              <span data-lang="ko">장소</span><span data-lang="en">Venue</span>
+              <span data-lang="ko">장소</span><span data-lang="en">Venue</span><span data-lang="fr">Lieu</span>
             </span>
             <span class="conf-spotlight-meta-value">
               <span data-lang="ko">{{ conf.venue_ko }}</span>
-              <span data-lang="en">{{ conf.venue_en }}</span>
+              <span data-lang="en">{{ conf.venue_en }}</span><span data-lang="fr">{{ conf.venue_fr | default: conf.venue_en }}</span>
             </span>
           </div>
           <div class="conf-spotlight-meta-item">
             <span class="conf-spotlight-meta-label">
-              <span data-lang="ko">발표 형식</span><span data-lang="en">Formats</span>
+              <span data-lang="ko">발표 형식</span><span data-lang="en">Formats</span><span data-lang="fr">Formats</span>
             </span>
             <span class="conf-spotlight-meta-value">
               <span data-lang="ko">{{ conf.formats_ko }}</span>
-              <span data-lang="en">{{ conf.formats_en }}</span>
+              <span data-lang="en">{{ conf.formats_en }}</span><span data-lang="fr">{{ conf.formats_fr | default: conf.formats_en }}</span>
             </span>
           </div>
         </div>
@@ -70,19 +70,19 @@
         <div class="conf-spotlight-actions">
           <a href="{{ '/conferences/' | append: conf.id | append: '/' | relative_url }}" class="btn btn-primary">
             <span data-lang="ko">학술대회 안내 →</span>
-            <span data-lang="en">Conference Details →</span>
+            <span data-lang="en">Conference Details →</span><span data-lang="fr">Détails du congrès →</span>
           </a>
           {% if conf.partner_event %}
           {% if conf.registration_open and conf.registration_link != "" %}
           <a href="{{ conf.registration_link }}" class="btn btn-outline" target="_blank" rel="noopener">
             <span data-lang="ko">사전등록</span>
-            <span data-lang="en">Pre-register</span>
+            <span data-lang="en">Pre-register</span><span data-lang="fr">Préinscription</span>
           </a>
           {% endif %}
           {% else %}
           <a href="{{ '/submit/' | relative_url }}" class="btn btn-outline">
             <span data-lang="ko">논문 투고</span>
-            <span data-lang="en">Submit a Paper</span>
+            <span data-lang="en">Submit a Paper</span><span data-lang="fr">Soumettre un article</span>
           </a>
           {% endif %}
         </div>
@@ -99,23 +99,23 @@
         <div class="conf-spotlight-poster-placeholder" aria-hidden="true">
           <span class="conf-poster-ph-label">
             <span data-lang="ko">포스터 준비 중</span>
-            <span data-lang="en">POSTER COMING SOON</span>
+            <span data-lang="en">POSTER COMING SOON</span><span data-lang="fr">AFFICHE À VENIR</span>
           </span>
           <div class="conf-poster-ph-badge">
             <span data-lang="ko">{{ conf.subtitle_ko }}</span>
-            <span data-lang="en">{{ conf.subtitle_en }}</span>
+            <span data-lang="en">{{ conf.subtitle_en }}</span><span data-lang="fr">{{ conf.subtitle_fr | default: conf.subtitle_en }}</span>
           </div>
           <p class="conf-poster-ph-title">
             <span data-lang="ko">{{ conf.title_ko }}</span>
-            <span data-lang="en">{{ conf.title_en }}</span>
+            <span data-lang="en">{{ conf.title_en }}</span><span data-lang="fr">{{ conf.title_fr | default: conf.title_en }}</span>
           </p>
           <p class="conf-poster-ph-date">
             <span data-lang="ko">{{ conf.date_ko }}</span>
-            <span data-lang="en">{{ conf.date_en }}</span>
+            <span data-lang="en">{{ conf.date_en }}</span><span data-lang="fr">{{ conf.date_fr | default: conf.date_en }}</span>
           </p>
           <p class="conf-poster-ph-venue">
             <span data-lang="ko">{{ conf.venue_ko }}</span>
-            <span data-lang="en">{{ conf.venue_en }}</span>
+            <span data-lang="en">{{ conf.venue_en }}</span><span data-lang="fr">{{ conf.venue_fr | default: conf.venue_en }}</span>
           </p>
         </div>
         {% endif %}
