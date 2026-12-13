@@ -78,8 +78,8 @@ permalink: /about/
         <span data-lang="en">Scholarly Research</span><span data-lang="fr">Recherche scientifique</span>
       </div>
       <p class="mission-desc">
-        <span data-lang="ko">학술지 「피지컬 AI 연구」 발행 및 엄격한 동료 심사를 통해 피지컬 AI 분야의 연구 수준을 높입니다.</span>
-        <span data-lang="en">Advancing research quality in Physical AI through the publication of <em>Physical AI Research</em> (JKPAI) and rigorous peer review.</span><span data-lang="fr">Améliorer la qualité de la recherche en IA physique grâce à la publication de <em>Physical AI Research</em> (JKPAI) et à une évaluation rigoureuse par les pairs.</span>
+        <span data-lang="ko">학술지 「피지컬인공지능 연구」 발행 및 엄격한 동료 심사를 통해 피지컬 AI 분야의 연구 수준을 높입니다.</span>
+        <span data-lang="en">Advancing research quality in Physical AI through the publication of <em>Journal of Physical AI Research</em> (JPAI) and rigorous peer review.</span><span data-lang="fr">Améliorer la qualité de la recherche en IA physique grâce à la publication de <em>Journal of Physical AI Research</em> (JPAI) et à une évaluation rigoureuse par les pairs.</span>
       </p>
     </div>
     <div class="mission-card">
@@ -111,7 +111,7 @@ permalink: /about/
         <span data-lang="en">International Ties</span><span data-lang="fr">Liens internationaux</span>
       </div>
       <p class="mission-desc">
-        <span data-lang="ko">해외 학술단체 및 연구기관과의 협력을 통해 한국 피지컬 AI 연구의 국제적 위상을 높입니다.</span>
+        <span data-lang="ko">해외 학술단체 및 연구기관과의 협력을 통해 한국 피지컬인공지능 연구의 국제적 위상을 높입니다.</span>
         <span data-lang="en">Raising the international profile of Korean Physical AI research through partnerships with overseas academic societies and research institutions.</span><span data-lang="fr">Accroître le rayonnement international de la recherche coréenne en IA physique grâce à des partenariats avec des sociétés savantes et des instituts de recherche étrangers.</span>
       </p>
     </div>
@@ -122,7 +122,7 @@ permalink: /about/
         <span data-lang="en">Talent Development</span><span data-lang="fr">Formation des talents</span>
       </div>
       <p class="mission-desc">
-        <span data-lang="ko">차세대 피지컬 AI 연구자와 엔지니어 양성을 위한 학술 지원 및 경력 개발 프로그램을 운영합니다.</span>
+        <span data-lang="ko">차세대 피지컬인공지능 연구자와 엔지니어 양성을 위한 학술 지원 및 경력 개발 프로그램을 운영합니다.</span>
         <span data-lang="en">Supporting the next generation of Physical AI researchers and engineers through academic support and career development programs.</span><span data-lang="fr">Accompagner la prochaine génération de chercheurs et d'ingénieurs en IA physique par un soutien académique et des programmes de développement de carrière.</span>
       </p>
     </div>
@@ -340,12 +340,12 @@ permalink: /about/
         <span data-lang="en">Planned</span><span data-lang="fr">Prévu</span>
       </div>
       <div class="timeline-title timeline-title--pending">
-        <span data-lang="ko">학술지 「피지컬 AI 연구」 창간호 발행</span>
-        <span data-lang="en">Inaugural issue of <em>Physical AI Research</em> (JKPAI)</span><span data-lang="fr">Premier numéro de <em>Physical AI Research</em> (JKPAI)</span>
+        <span data-lang="ko">학술지 「피지컬인공지능 연구」 창간호 발행</span>
+        <span data-lang="en">Inaugural issue of <em>Journal of Physical AI Research</em> (JPAI)</span><span data-lang="fr">Premier numéro de <em>Journal of Physical AI Research</em> (JPAI)</span>
       </div>
       <p class="timeline-desc">
-        <span data-lang="ko">학회지 「피지컬 AI 연구(Physical AI Research, JKPAI)」 제1권 제1호 발행.</span>
-        <span data-lang="en">Publication of Volume 1, Issue 1 of <em>Physical AI Research</em> (JKPAI).</span><span data-lang="fr">Publication du volume 1, numéro 1 de <em>Physical AI Research</em> (JKPAI).</span>
+        <span data-lang="ko">학회지 「피지컬인공지능 연구(Journal of Physical AI Research, JPAI)」 제1권 제1호 발행.</span>
+        <span data-lang="en">Publication of Volume 1, Issue 1 of <em>Journal of Physical AI Research</em> (JPAI).</span><span data-lang="fr">Publication du volume 1, numéro 1 de <em>Journal of Physical AI Research</em> (JPAI).</span>
       </p>
     </div>
 

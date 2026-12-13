@@ -38,7 +38,7 @@ This file gives a new Claude instance full context on the KSPAI website project 
 ## What this project is
 
 Two sister Korean academic organizations share one website:
-- **한국피지컬인공지능학회** (Korean Society for Physical AI, KSPAI) — `kspai.org`. These are the official names (the logo is designed around them): not "Korean Society for Physical Artificial Intelligence" (tried and reverted 2026-11-24 as too long), not "…of Physical…", not 한국피지컬AI학회.
+- **한국피지컬인공지능학회** (Korean Society for Physical AI, KSPAI) — `kspai.org`. These are the official names (the official logo, `kspai-logo-official.ai`, says "for"): not "Korean Society for Physical Artificial Intelligence" (tried and reverted 2026-11-24 as too long), not "…of Physical…", not 한국피지컬AI학회.
 - **한국피지컬인공지능교육연구소** (Korean Institute of Physical AI Education & Research)
 
 The site is fully bilingual (Korean/English), with partial French (since 2026-12-09; untranslated content shows English), built with Jekyll, hosted on GitHub Pages at `https://github.com/aaron-kr/kspai.org` (originally named `physical-ai-home`).
@@ -266,7 +266,7 @@ A `description:` containing `: ` (e.g. `분야: 로보틱스`) is invalid YAML; 
 | File | What it owns | What it does NOT do |
 |---|---|---|
 | `_data/nav.yml` | Full nav structure | No logic |
-| `_data/research.yml` | Research area cards | No logic |
+| `_data/research.yml` | The 8 research fields = submission tracks (journal and conference) = 편집위원회 분과: homepage cards, /research/, /journal/ 제4조, /submit/ grid, board menus | Titles repeated in `conferences.yml` → 2027-winter `topics`: keep in step |
 | `lang.js` | All translation strings + language engine | No theme logic |
 | `func.js` | Theme toggle, scroll fade-in, nav transparency, desktop dropdowns, mobile menu | No translations |
 | `_includes/head.html` | Anti-flash inline script (theme, language, banner visibility), font links | No content |
@@ -328,10 +328,16 @@ The old "설립준비위원회" placeholder `status:` block is commented out at 
 
 ## Journal & submission system
 
-The journal `피지컬 AI 연구` (Physical AI Research, JKPAI). The Nov 2026 HWP template (sent by the society, correct as is) writes `피지컬AI 연구`:
+The journal is **「피지컬인공지능 연구」 / Journal of Physical AI Research** (abbreviation JPAI), renamed 2026-12-13 everywhere (site, HWP template, 학술교육원 documents). Society decisions of 2026-12-13, all applied:
+- **Tracks:** journal = conference = the 8 tracks in `_data/research.yml` (the 7 conference tracks + 피지컬AI 제조공정). No 기타 option. The conference board takes KSPAI papers only (no KLife tracks).
+- **Review outcomes (4):** 게재 가 (Accept) / 수정 후 게재 (Minor Revision) / 수정 후 재심 (Major Revision) / 게재 불가 (Reject); 3 reviewers, 2 of 3 '게재 가' to accept.
+- **Manuscript rules:** English abstract about 300 words; keywords 5–7 per language; at least 15 references; extra pages 7–8 ₩20,000, 9+ ₩30,000 (fees as of 2026); authors disclose generative AI use (연구윤리규정 제2조 8).
+- **Documents for 학술교육원** live outside the repo in `ANALYSIS/kspai-earticle-2026-12-13/`; the public `assets/files/kspai-copyright-ethics-forms.docx` is the same file as the package's 저작권이양동의서/윤리서약서. Change them together with the site.
+
+Details:
 - **Submission email:** `paper@kspai.org` (still accepted)
-- **Email subject format:** `[JKPAI 논문투고] 논문 제목`
-- **Template location:** `assets/files/kspai-journal-template.hwp` (replace the file in place to update; links use `download="KSPAI 논문양식.hwp"`)
+- **Email subject format:** `[JPAI 논문투고] 논문 제목`
+- **Template location:** `assets/files/kspai-journal-template.hwp` (replace the file in place to update; links use `download="KSPAI 논문양식.hwp"`). To edit its text, script Hancom Office NEO through COM (`HWPFrame.HwpObject`, `HAction` "AllReplace"). On this PC it opens and saves without a security prompt. Save the `.ps1` as UTF-8 **with BOM**, or Windows PowerShell 5.1 garbles the Korean. Wrap a single pair as `@(,@('a','b'))`, or PowerShell flattens it into characters. Run it in a `Start-Job` with a timeout: opening `.docx` in Hancom hangs on a dialog.
 - **Submission boards (since 2026-11-24):** `/submit/inaugural/` (창간호, temporary, until 2027-01-31) and `/submit/conference/` (2027 winter). Config `_data/paper_boards.yml`, include `paper-board.html`, JS `paper-board.js`. Backend is Google Apps Script in `scripts/submission-backend/` (files go to the society's Drive, rows to a Sheet). **Deadlines are duplicated** in `paper_boards.yml` (display) and `Code.gs` `BOARDS` (enforced): change both. Blank `endpoint` = boards show an email fallback.
 - **After the inaugural issue:** journal submissions move to the online submission/review system that (주)학술교육원 is building. The temporary 창간호 board should then be retired.
 

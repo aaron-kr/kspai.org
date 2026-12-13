@@ -9,6 +9,29 @@ Dates are commit dates (KST). Entries before 2026-10-29 were reconstructed from 
 
 ---
 
+## 2026-12-13
+
+Society decisions sent to 학술교육원 (online submission system). The owner forwarded the answers; everything below applies them.
+
+### Content
+- **Journal renamed** 「피지컬인공지능 연구」 / *Journal of Physical AI Research* (was 「피지컬 AI 연구」 / *Physical AI Research*). Abbreviation **JPAI** (was JKPAI): the journal does not focus on "Korean". Changed on every page, in YAML, news posts, `fr-strings.json`, the HWP template and the 학술교육원 documents.
+- **Research fields = submission tracks = conference tracks = 편집위원회 분과.** `_data/research.yml` now holds the 8 tracks: the 7 conference tracks (which are also the 7 editorial divisions) plus the new **피지컬AI 제조공정** (Physical AI Manufacturing Processes). The 11 old research areas were folded in: 체화지능, 자율 로보틱스 and 디지털 트윈 → 시스템; 센서 융합 and 영상처리 → 비전및인식; 산업 응용 → 제조공정. One list now drives the homepage cards, `/research/`, `/about/` scope tags, `/journal/` 제4조, the `/submit/` grid, both boards' track menus and the 2027-winter track table. `conferences.yml` 2027-winter `topics` repeats the titles. The homepage research grid is 4 columns (two rows of 4; 2 columns under 1100px).
+- **Conference board is KSPAI-only:** removed the 삶의질정보학회 (KLife) track group and the 기타 (Other) option (`paper-board.html`, `paper_boards.yml`). Updated the wording on `/submit/conference/`, the call-for-papers news post and the 2027-winter page. The KLife column left the track table, replaced by a note to submit KLife papers to paper@klife.re.kr. Joint-event info (fees, accounts, contacts) is unchanged.
+- **Review outcomes, now 4:** 게재 가 (Accept) / 수정 후 게재 (Minor Revision) / 수정 후 재심 (Major Revision) / 게재 불가 (Reject). Changed in /journal/ 심사규정 제2·3·5조, the review step on `/submit/` and the 심사평가서 (score bands 25–30 / 18–24 / 11–17 / ≤10). A minor revision counts as acceptance once confirmed.
+- **Manuscript rules now follow the society's HWP template:** English abstract about 300 words (was 250), keywords 5–7 (was 5+), at least 15 references (new). Changed on `/journal/`, `/submit/` and the board's keyword label. The fee note now reads "2026년 기준".
+- **Generative AI disclosure:** authors must state any use of generative AI or other AI tools and its scope, and AI tools cannot be authors. Added as item 8 of 연구윤리규정 제2조 (KO/EN/FR), to the ethics checkbox on both boards, and to the pledge form.
+- **HWP template** (`kspai-journal-template.hwp`), edited with Hancom: JKPAI → JPAI in the DOI and reference examples; journal name (Korean and English, header, title line, reference example), extra-page fees now match the site (7–8쪽 ₩20,000, 9쪽+ ₩30,000), "참고문헌은 15개 이상", and "Write 5-7 keywords" in the English abstract text.
+- **심사평가서 layout:** score-cell padding cut from 20pt to 6pt and criterion ⑥ shortened, so the scoring table fits on page 1 and the form fits on 2 pages. The table is kept together, with its header row repeating if it breaks.
+- **Logos:** deleted 11 unused files whose English line read "Korean Society **of** Physical AI" (the four text SVGs, `logo-light-full`, `logo-light-vert-fade`, `-fade1`, `-vert0`, `logo-silicon*`). The owner's official file (`kspai-logo-official.ai`) says "for".
+
+### Fixes
+- **"Submit a Paper" on the homepage conference spotlight** went to the journal guide `/submit/`. It now uses the conference's `submit_link` (`/submit/conference/`). The conference page sidebar does the same while the CFP is open. `submit_link` was set in `conferences.yml` but never read.
+- **Author forms:** `assets/files/kspai-copyright-ethics-forms.docx` said "Korean Society for Physical **Artificial Intelligence**". Now "for Physical AI", with the new journal name and the AI item.
+
+### Tooling / Docs
+- The package for (주)학술교육원 is outside the repo in `ANALYSIS/kspai-earticle-2026-12-13/` (심사평가서, 저작권이양동의서/윤리서약서, 투고분야및종류, official logo `.ai`). Its pledge file is byte-identical to `assets/files/kspai-copyright-ethics-forms.docx`. The `KSPAI_*.docx` drafts in the owner's Google Drive are outdated; don't send them or commit them. Stray copies and the superseded `ANALYSIS/kspai-docs-2026-11-24/` set were deleted.
+- CLAUDE.md: the society's decisions, the single research/track list, JPAI, and how to script Hancom for HWP edits.
+
 ## 2026-12-09
 
 ### Features

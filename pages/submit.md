@@ -4,10 +4,10 @@ title: 논문투고안내
 title_ko: 논문투고안내
 title_en: Paper Submission Guide
 title_fr: Guide de soumission
-subtitle_ko: 피지컬 AI 연구 논문지 원고 모집
-subtitle_en: Call for Papers — Physical AI Research (JKPAI)
-subtitle_fr: Appel à contributions — Physical AI Research (JKPAI)
-description: 한국피지컬인공지능학회 학술지(JKPAI) 논문 투고 안내 — 연구 범위, 작성 요령, 투고 방법, 심사 절차, 게재료 안내.
+subtitle_ko: 피지컬인공지능 연구 논문지 원고 모집
+subtitle_en: Call for Papers — Journal of Physical AI Research (JPAI)
+subtitle_fr: Appel à contributions — Journal of Physical AI Research (JPAI)
+description: 한국피지컬인공지능학회 학술지(JPAI) 논문 투고 안내 — 연구 범위, 작성 요령, 투고 방법, 심사 절차, 게재료 안내.
 permalink: /submit/
 ---
 
@@ -22,8 +22,8 @@ permalink: /submit/
   <div class="download-card-body">
     <div class="download-badge">논문 작성 양식 · Paper Template</div>
     <div class="download-card-title">
-      <span data-lang="ko">피지컬 AI 연구 (JKPAI) 논문 양식 — HWP</span>
-      <span data-lang="en">Physical AI Research (JKPAI) Paper Template — HWP</span><span data-lang="fr">Modèle d'article Physical AI Research (JKPAI) — HWP</span>
+      <span data-lang="ko">피지컬인공지능 연구 (JPAI) 논문 양식 — HWP</span>
+      <span data-lang="en">Journal of Physical AI Research (JPAI) Paper Template — HWP</span><span data-lang="fr">Modèle d'article Journal of Physical AI Research (JPAI) — HWP</span>
     </div>
     <p class="download-card-desc">
       <span data-lang="ko">공식 HWP 논문 양식을 내려받아 작성 후 제출하시기 바랍니다. 반드시 최신 버전을 사용하시기 바랍니다. (최종 수정: 2026년 11월)</span>
@@ -47,16 +47,16 @@ permalink: /submit/
     <span data-lang="en">Call for Papers</span><span data-lang="fr">Appel à contributions</span>
   </h2>
   <p class="page-section-text">
-    <span data-lang="ko">한국피지컬인공지능학회는 학술지 <strong>「피지컬 AI 연구」(Physical AI Research, JKPAI)</strong>를 통해 피지컬 AI 분야의 이론적·응용적 연구 논문을 상시 접수합니다. 로보틱스, 체화지능, 자율시스템, 디지털 트윈, 인간-로봇 상호작용, 피지컬 AI 교육 및 이와 융합된 제반 분야의 독창적인 연구 성과를 발표할 수 있는 공개적 학술 플랫폼입니다. 학계, 산업체, 대학원생 모든 연구자의 적극적인 참여를 환영합니다.</span>
-    <span data-lang="en">The Korean Society for Physical AI (KSPAI) invites submissions to its peer-reviewed journal, <strong><em>Physical AI Research</em> (JKPAI)</strong>. The journal publishes original theoretical and applied research in robotics, embodied intelligence, autonomous systems, digital twins, human-robot interaction, Physical AI education, and related interdisciplinary fields. We welcome contributions from researchers in academia, industry, and graduate programs.</span><span data-lang="fr">La Société coréenne d'IA physique (KSPAI) invite les chercheurs à soumettre leurs travaux à sa revue à comité de lecture, <strong><em>Physical AI Research</em> (JKPAI)</strong>. La revue publie des recherches théoriques et appliquées originales en robotique, intelligence incarnée, systèmes autonomes, jumeaux numériques, interaction humain-robot, enseignement de l'IA physique et domaines interdisciplinaires connexes. Les contributions de chercheurs universitaires, de l'industrie et de doctorants sont les bienvenues.</span>
+    <span data-lang="ko">한국피지컬인공지능학회는 학술지 <strong>「피지컬인공지능 연구」(Journal of Physical AI Research, JPAI)</strong>를 통해 피지컬 AI 분야의 이론적·응용적 연구 논문을 상시 접수합니다. 로보틱스, 체화지능, 자율시스템, 디지털 트윈, 인간-로봇 상호작용, 피지컬 AI 교육 및 이와 융합된 제반 분야의 독창적인 연구 성과를 발표할 수 있는 공개적 학술 플랫폼입니다. 학계, 산업체, 대학원생 모든 연구자의 적극적인 참여를 환영합니다.</span>
+    <span data-lang="en">The Korean Society for Physical AI (KSPAI) invites submissions to its peer-reviewed journal, <strong><em>Journal of Physical AI Research</em> (JPAI)</strong>. The journal publishes original theoretical and applied research in robotics, embodied intelligence, autonomous systems, digital twins, human-robot interaction, Physical AI education, and related interdisciplinary fields. We welcome contributions from researchers in academia, industry, and graduate programs.</span><span data-lang="fr">La Société coréenne d'IA physique (KSPAI) invite les chercheurs à soumettre leurs travaux à sa revue à comité de lecture, <strong><em>Journal of Physical AI Research</em> (JPAI)</strong>. La revue publie des recherches théoriques et appliquées originales en robotique, intelligence incarnée, systèmes autonomes, jumeaux numériques, interaction humain-robot, enseignement de l'IA physique et domaines interdisciplinaires connexes. Les contributions de chercheurs universitaires, de l'industrie et de doctorants sont les bienvenues.</span>
   </p>
 
   <div class="journal-meta-grid">
     <div class="journal-meta-item">
       <span class="meta-label">JOURNAL</span>
       <strong>
-        <span data-lang="ko">피지컬 AI 연구 (JKPAI)</span>
-        <span data-lang="en">Physical AI Research (JKPAI)</span>
+        <span data-lang="ko">피지컬인공지능 연구 (JPAI)</span>
+        <span data-lang="en">Journal of Physical AI Research (JPAI)</span>
       </strong>
     </div>
     <div class="journal-meta-item">
@@ -110,14 +110,14 @@ permalink: /submit/
     <span data-lang="en">Papers in the following {{ site.data.research.size }} tracks and related interdisciplinary areas are welcome. Authors must indicate the relevant track at submission; the editorial board makes the final determination.</span><span data-lang="fr">Les articles relevant des {{ site.data.research.size }} thématiques suivantes et des domaines interdisciplinaires connexes sont les bienvenus. Les auteurs indiquent la thématique concernée lors de la soumission ; le comité de rédaction décide en dernier ressort.</span>
   </p>
   <div class="submit-scope-grid">
-    {% for area in site.data.research %}
+    {% for t in site.data.research %}
     <div class="submit-scope-item">
-      <span class="research-num">{{ area.num }}</span>
+      <span class="research-num">{{ t.num }}</span>
       <div>
-        <strong><span data-lang="ko">{{ area.track_ko }}</span><span data-lang="en">{{ area.track_en }}</span><span data-lang="fr">{{ area.track_fr | default: area.track_en }}</span></strong>
+        <strong><span data-lang="ko">{{ t.title_ko }}</span><span data-lang="en">{{ t.title_en }}</span><span data-lang="fr">{{ t.title_fr }}</span></strong>
         <div class="submit-scope-sub">
-          <span data-lang="ko">{{ area.track_sub_ko }}</span>
-          <span data-lang="en">{{ area.track_sub_en }}</span><span data-lang="fr">{{ area.track_sub_fr | default: area.track_sub_en }}</span>
+          <span data-lang="ko">{{ t.sub_ko }}</span>
+          <span data-lang="en">{{ t.sub_en }}</span><span data-lang="fr">{{ t.sub_fr }}</span>
         </div>
       </div>
     </div>
@@ -167,8 +167,8 @@ permalink: /submit/
       <div>
         <strong><span data-lang="ko">표지 구성</span><span data-lang="en">Cover Page</span><span data-lang="fr">Page de titre</span></strong>
         <p>
-          <span data-lang="ko">국문·영문 제목, 저자 성명·소속·직위(국문·영문)를 기재합니다. 국문 요약 500자 내외, 영문 요약 250 단어 내외, 국문·영문 키워드 각 5개 이상을 포함해야 합니다. 교신저자(Corresponding Author)를 반드시 표기합니다.</span>
-          <span data-lang="en">Include title, author names, affiliations, and positions in both Korean and English. Include a Korean abstract (~500 characters), English abstract (~250 words), and at least 5 keywords in each language. The corresponding author must be identified.</span><span data-lang="fr">Indiquer le titre, les noms, affiliations et fonctions des auteurs en coréen et en anglais. Inclure un résumé en coréen (~500 caractères), un résumé en anglais (~250 mots) et au moins 5 mots-clés dans chaque langue. L'auteur correspondant doit être identifié.</span>
+          <span data-lang="ko">국문·영문 제목, 저자 성명·소속·직위(국문·영문)를 기재합니다. 국문 요약 500자 내외, 영문 요약 300 단어 내외, 국문·영문 키워드 각 5~7개를 포함해야 합니다. 교신저자(Corresponding Author)를 반드시 표기합니다.</span>
+          <span data-lang="en">Include title, author names, affiliations, and positions in both Korean and English. Include a Korean abstract (~500 characters), English abstract (~300 words), and 5–7 keywords in each language. The corresponding author must be identified.</span><span data-lang="fr">Indiquer le titre, les noms, affiliations et fonctions des auteurs en coréen et en anglais. Inclure un résumé en coréen (~500 caractères), un résumé en anglais (~300 mots) et 5 à 7 mots-clés dans chaque langue. L'auteur correspondant doit être identifié.</span>
         </p>
       </div>
     </div>
@@ -200,12 +200,12 @@ permalink: /submit/
       <div>
         <strong><span data-lang="ko">참고문헌</span><span data-lang="en">References</span><span data-lang="fr">Références</span></strong>
         <p>
-          <span data-lang="ko">본문 내 [1], [1-3], [1,2,5] 형식으로 인용하며, 참고문헌 목록은 인용 순서대로 영어로 작성합니다.</span>
-          <span data-lang="en">Use numbered in-text citations: [1], [1-3], [1,2,5]. The reference list follows citation order and must be written in English.</span><span data-lang="fr">Utiliser des citations numérotées dans le texte : [1], [1-3], [1,2,5]. La liste des références suit l'ordre des citations et doit être rédigée en anglais.</span>
+          <span data-lang="ko">본문 내 [1], [1-3], [1,2,5] 형식으로 인용하며, 참고문헌 목록은 인용 순서대로 영어로 작성하며, 15개 이상 작성합니다.</span>
+          <span data-lang="en">Use numbered in-text citations: [1], [1-3], [1,2,5]. The reference list follows citation order, must be written in English, and must include at least 15 references.</span><span data-lang="fr">Utiliser des citations numérotées dans le texte : [1], [1-3], [1,2,5]. La liste des références suit l'ordre des citations, doit être rédigée en anglais et compter au moins 15 références.</span>
         </p>
         <div class="ref-example-block">
           <div class="ref-example-block-label">Format Examples</div>
-          <div>[1] G. D. Hong, S. M. Kim, &amp; S. Y. Ahn (2025). A Study on Embodied Intelligence Control. <em>Physical AI Research</em>, 1(1), 1–8. DOI: 10.xxxxx/JKPAI.1.1.001</div>
+          <div>[1] G. D. Hong, S. M. Kim, &amp; S. Y. Ahn (2025). A Study on Embodied Intelligence Control. <em>Journal of Physical AI Research</em>, 1(1), 1–8. DOI: 10.xxxxx/JPAI.1.1.001</div>
           <div>[2] G. D. Hong. (2025). Robotic locomotion via embodied learning. In <em>Proc. KSPAI 2025 Annual Conference</em> (pp. 45–52). KSPAI.</div>
           <div>[3] A. A. Author &amp; B. B. Author. (2024). <em>Title of book.</em> Seoul: University Press.</div>
         </div>
@@ -227,8 +227,8 @@ permalink: /submit/
   <div class="submit-note">
     <span class="submit-note-icon">📬</span>
     <div>
-      <span data-lang="ko"><strong>지금 열려 있는 논문 모집 게시판:</strong> <a href="/submit/inaugural/">「피지컬 AI 연구」 창간호 논문 모집</a> · <a href="/submit/conference/">2027 동계 공동학술대회 논문 투고</a>. 게시판에서 바로 파일을 올리실 수 있으며, 아래 이메일 투고도 계속 받습니다. 학술지 온라인 논문투고심사시스템은 창간호 이후 개설하여 별도로 공지합니다.</span>
-      <span data-lang="en"><strong>Open submission boards:</strong> <a href="/submit/inaugural/">Physical AI Research — inaugural issue</a> · <a href="/submit/conference/">2027 Winter Joint Conference</a>. You can upload files there directly; email submission below still works. A full online submission and review system will open after the inaugural issue.</span><span data-lang="fr"><strong>Plateformes de soumission ouvertes :</strong> <a href="/submit/inaugural/">Physical AI Research — premier numéro</a> · <a href="/submit/conference/">Congrès conjoint d'hiver 2027</a>. Vous pouvez y déposer vos fichiers directement ; la soumission par courriel ci-dessous reste possible. Un système complet de soumission et d'évaluation en ligne ouvrira après le premier numéro.</span>
+      <span data-lang="ko"><strong>지금 열려 있는 논문 모집 게시판:</strong> <a href="/submit/inaugural/">「피지컬인공지능 연구」 창간호 논문 모집</a> · <a href="/submit/conference/">2027 동계 공동학술대회 논문 투고</a>. 게시판에서 바로 파일을 올리실 수 있으며, 아래 이메일 투고도 계속 받습니다. 학술지 온라인 논문투고심사시스템은 창간호 이후 개설하여 별도로 공지합니다.</span>
+      <span data-lang="en"><strong>Open submission boards:</strong> <a href="/submit/inaugural/">Journal of Physical AI Research — inaugural issue</a> · <a href="/submit/conference/">2027 Winter Joint Conference</a>. You can upload files there directly; email submission below still works. A full online submission and review system will open after the inaugural issue.</span><span data-lang="fr"><strong>Plateformes de soumission ouvertes :</strong> <a href="/submit/inaugural/">Journal of Physical AI Research — premier numéro</a> · <a href="/submit/conference/">Congrès conjoint d'hiver 2027</a>. Vous pouvez y déposer vos fichiers directement ; la soumission par courriel ci-dessous reste possible. Un système complet de soumission et d'évaluation en ligne ouvrira après le premier numéro.</span>
     </div>
   </div>
 
@@ -274,7 +274,7 @@ permalink: /submit/
         </p>
         <div class="email-block">
           <span class="email-block-label">Subject:</span>
-          <code>[JKPAI 논문투고] 논문 제목</code>
+          <code>[JPAI 논문투고] 논문 제목</code>
         </div>
         <div class="email-block">
           <span class="email-block-label">To:</span>
@@ -299,8 +299,8 @@ permalink: /submit/
       <div>
         <strong><span data-lang="ko">심사 및 결과 통보</span><span data-lang="en">Review &amp; Decision</span><span data-lang="fr">Évaluation et décision</span></strong>
         <p>
-          <span data-lang="ko">편집위원회가 투고 분야 적합성을 검토한 후 관련 분야 전문 심사위원 3인에게 이중 익명 심사를 의뢰합니다. 심사 결과(게재 확정/수정 후 게재/게재 불가)는 이메일로 통보됩니다.</span>
-          <span data-lang="en">The editorial board checks scope suitability, then assigns three expert reviewers for double-blind review. The decision (accept / revise / reject) will be communicated by email.</span><span data-lang="fr">Le comité de rédaction vérifie l'adéquation au champ de la revue, puis désigne trois évaluateurs experts pour une évaluation en double aveugle. La décision (acceptation / révision / rejet) est communiquée par courriel.</span>
+          <span data-lang="ko">편집위원회가 투고 분야 적합성을 검토한 후 관련 분야 전문 심사위원 3인에게 이중 익명 심사를 의뢰합니다. 심사 결과(게재 가/수정 후 게재/수정 후 재심/게재 불가)는 이메일로 통보됩니다.</span>
+          <span data-lang="en">The editorial board checks scope suitability, then assigns three expert reviewers for double-blind review. The decision (accept / minor revision / major revision / reject) will be communicated by email.</span><span data-lang="fr">Le comité de rédaction vérifie l'adéquation au champ de la revue, puis désigne trois évaluateurs experts pour une évaluation en double aveugle. La décision (acceptation / révision mineure / révision majeure / rejet) est communiquée par courriel.</span>
         </p>
       </div>
     </div>
@@ -352,10 +352,10 @@ permalink: /submit/
   </div>
 
   <p class="fee-note">
-    <span data-lang="ko">※ 위 게재료는 2025년 기준이며, 학회 운영 이사회 결정에 따라 변경될 수 있습니다.<br>
+    <span data-lang="ko">※ 위 게재료는 2026년 기준이며, 학회 운영 이사회 결정에 따라 변경될 수 있습니다.<br>
     ※ 학생 제1저자 할인은 투고 시 재학 증명서(또는 학생증 사본) 제출이 필요합니다.</span>
-    <span data-lang="en">※ Fees are as of 2025 and are subject to change by the Board of Directors.<br>
-    ※ The student discount requires proof of enrollment (enrollment certificate or student ID copy) at time of submission.</span><span data-lang="fr">※ Tarifs en vigueur depuis 2025, susceptibles d'être modifiés par le conseil d'administration.<br> ※ La réduction étudiante nécessite un justificatif d'inscription (certificat de scolarité ou copie de la carte d'étudiant) au moment de la soumission.</span>
+    <span data-lang="en">※ Fees are as of 2026 and are subject to change by the Board of Directors.<br>
+    ※ The student discount requires proof of enrollment (enrollment certificate or student ID copy) at time of submission.</span><span data-lang="fr">※ Tarifs en vigueur depuis 2026, susceptibles d'être modifiés par le conseil d'administration.<br> ※ La réduction étudiante nécessite un justificatif d'inscription (certificat de scolarité ou copie de la carte d'étudiant) au moment de la soumission.</span>
   </p>
 </div>
 
@@ -370,8 +370,8 @@ permalink: /submit/
   <div class="contact-narrow">
     <div class="contact-card">
       <p class="contact-card-title">
-        <span data-lang="ko">피지컬 AI 연구 편집 사무국</span>
-        <span data-lang="en">JKPAI Editorial Office</span><span data-lang="fr">Rédaction de la JKPAI</span>
+        <span data-lang="ko">피지컬인공지능 연구 편집 사무국</span>
+        <span data-lang="en">JPAI Editorial Office</span><span data-lang="fr">Rédaction de la JPAI</span>
       </p>
       <p class="contact-card-desc">
         <span data-lang="ko">논문 투고 및 심사 관련 문의는 아래 이메일로 연락하시기 바랍니다.</span>

@@ -1,11 +1,11 @@
 ---
 layout: post
-title: "논문 모집 안내 — 학술지 「피지컬 AI 연구」 창간호 · 2027 동계 공동학술대회"
-title_ko: "논문 모집 안내 — 학술지 「피지컬 AI 연구」 창간호 · 2027 동계 공동학술대회"
-title_en: "Call for Papers — Physical AI Research Inaugural Issue & 2027 Winter Joint Conference"
+title: "논문 모집 안내 — 학술지 「피지컬인공지능 연구」 창간호 · 2027 동계 공동학술대회"
+title_ko: "논문 모집 안내 — 학술지 「피지컬인공지능 연구」 창간호 · 2027 동계 공동학술대회"
+title_en: "Call for Papers — Journal of Physical AI Research Inaugural Issue & 2027 Winter Joint Conference"
 excerpt_ko: "학술지 창간호 논문과 2027 동계 공동학술대회 발표 논문을 학회 홈페이지 게시판에서 온라인으로 접수합니다. 학술대회 접수 마감은 12월 31일입니다."
 excerpt_en: "Papers for the journal's inaugural issue and the 2027 Winter Joint Conference can now be submitted online. The conference deadline is December 31."
-description: "한국피지컬인공지능학회 논문 모집 공지 — 학술지 「피지컬 AI 연구」 창간호 논문 모집(2027년 1월까지) 및 2027 동계 공동학술대회 발표 논문 투고(2026년 12월 31일 마감)."
+description: "한국피지컬인공지능학회 논문 모집 공지 — 학술지 「피지컬인공지능 연구」 창간호 논문 모집(2027년 1월까지) 및 2027 동계 공동학술대회 발표 논문 투고(2026년 12월 31일 마감)."
 permalink: /news/call-for-papers/
 tag_ko: "공지사항"
 tag_en: "NOTICE"
@@ -39,7 +39,7 @@ links:
 
 한국피지컬인공지능학회에서 **두 가지 논문 모집 게시판**을 열었습니다. 각 게시판에서 양식을 내려받고, 작성한 논문 파일을 바로 올리실 수 있습니다. 접수가 완료되면 접수번호가 적힌 확인 메일이 발송됩니다.
 
-## 1. 학술지 「피지컬 AI 연구」 창간호 논문 모집
+## 1. 학술지 「피지컬인공지능 연구」 창간호 논문 모집
 
 - **접수 기간** : 2027년 1월 31일까지 (상시 접수)
 - **논문 종류** : 연구논문, 종설논문
@@ -57,7 +57,7 @@ links:
 - **발표 형식** : 구두 · 포스터 · 패들렛 (현장/온라인)
 - **게시판** : [학술대회 논문 투고](/submit/conference/)
 
-한국피지컬인공지능학회와 삶의질정보학회 투고 분야 모두 같은 게시판에서 받습니다. 발표자는 2027년 1월 22일까지 사전등록해 주십시오. 자세한 내용은 [학술대회 안내 페이지](/conferences/2027-winter/)를 참고하십시오.
+이 게시판은 한국피지컬인공지능학회 분과 논문만 접수합니다. 발표자는 2027년 1월 22일까지 사전등록해 주십시오. 자세한 내용은 [학술대회 안내 페이지](/conferences/2027-winter/)를 참고하십시오.
 
 ## 문의
 
@@ -69,7 +69,7 @@ links:
 
 KSPAI has opened **two paper submission boards**. On each board you can download the template and upload your paper directly. You will receive a confirmation email with your submission ID.
 
-## 1. Physical AI Research — inaugural issue
+## 1. Journal of Physical AI Research — inaugural issue
 
 - **Open until** : January 31, 2027 (rolling)
 - **Article types** : research articles, review articles
@@ -87,7 +87,7 @@ This board is a temporary page for the inaugural issue. Later issues will use th
 - **Formats** : oral, poster, Padlet (on-site or online)
 - **Board** : [Conference paper submission](/submit/conference/)
 
-Papers for both KSPAI and KLife tracks are accepted on the same board. Presenters should pre-register by January 22, 2027. See the [conference page](/conferences/2027-winter/) for details.
+The board accepts papers for KSPAI tracks only. Presenters should pre-register by January 22, 2027. See the [conference page](/conferences/2027-winter/) for details.
 
 ## Contact
 

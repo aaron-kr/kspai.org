@@ -4,9 +4,9 @@ title: 학술대회 논문 투고
 title_ko: "2027 동계 공동학술대회 논문 투고"
 title_en: "2027 Winter Joint Conference — Paper Submission"
 title_fr: "Congrès conjoint d'hiver 2027 — Soumission d'articles"
-subtitle_ko: 한국피지컬인공지능학회·삶의질정보학회 공동학술대회 발표 논문 접수
-subtitle_en: Paper submission for the KSPAI–KLife Joint Conference
-subtitle_fr: Soumission des articles pour le congrès conjoint KSPAI–KLife
+subtitle_ko: 한국피지컬인공지능학회 분과 발표 논문 접수
+subtitle_en: Paper submission for KSPAI tracks
+subtitle_fr: Soumission des articles pour les thématiques KSPAI
 description: "2027 동계 공동학술대회(2027년 1월 28-29일, 전주교육대학교) 발표 논문 온라인 접수 — 접수 마감 2026년 12월 31일."
 permalink: /submit/conference/
 ---
@@ -17,8 +17,8 @@ permalink: /submit/conference/
     <span data-lang="en">Call for Papers</span><span data-lang="fr">Appel à contributions</span>
   </h2>
   <p class="page-section-text">
-    <span data-lang="ko"><a href="/conferences/2027-winter/">2027 동계 공동학술대회</a>(2027년 1월 28~29일, 전주교육대학교 교사교육센터)에서 발표할 논문을 접수합니다. 한국피지컬인공지능학회와 삶의질정보학회 투고 분야 모두 이 게시판에서 받습니다.</span>
-    <span data-lang="en">Submit papers for the <a href="/conferences/2027-winter/">2027 Winter Joint Conference</a> (January 28–29, 2027, Teacher Education Center, Jeonju National University of Education). Papers for both KSPAI and KLife tracks are accepted on this board.</span><span data-lang="fr">Soumettez vos articles pour le <a href="/conferences/2027-winter/">Congrès conjoint d'hiver 2027</a> (28–29 janvier 2027, Teacher Education Center, Jeonju National University of Education). Les articles des sessions KSPAI et KLife sont acceptés sur cette plateforme.</span>
+    <span data-lang="ko"><a href="/conferences/2027-winter/">2027 동계 공동학술대회</a>(2027년 1월 28~29일, 전주교육대학교 교사교육센터)에서 발표할 논문을 접수합니다. 이 게시판은 한국피지컬인공지능학회 분과 논문만 접수합니다.</span>
+    <span data-lang="en">Submit papers for the <a href="/conferences/2027-winter/">2027 Winter Joint Conference</a> (January 28–29, 2027, Teacher Education Center, Jeonju National University of Education). This board accepts papers for KSPAI tracks only.</span><span data-lang="fr">Soumettez vos articles pour le <a href="/conferences/2027-winter/">Congrès conjoint d'hiver 2027</a> (28–29 janvier 2027, Teacher Education Center, Jeonju National University of Education). Cette plateforme n'accepte que les articles des thématiques KSPAI.</span>
   </p>
 
   <div class="join-steps">

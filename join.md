@@ -38,7 +38,7 @@ permalink: /join/
       <span class="about-feature-icon">🤝</span>
       <div>
         <strong><span data-lang="ko">네트워킹</span><span data-lang="en">Networking</span></strong>
-        <p><span data-lang="ko">국내외 피지컬 AI 연구자 및 전문가 네트워크</span><span data-lang="en">Access to a network of domestic and international Physical AI researchers and professionals</span></p>
+        <p><span data-lang="ko">국내외 피지컬인공지능 연구자 및 전문가 네트워크</span><span data-lang="en">Access to a network of domestic and international Physical AI researchers and professionals</span></p>
       </div>
     </div>
     <div class="about-feature-item">

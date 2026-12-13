@@ -62,21 +62,21 @@ permalink: /conferences/2027-winter/
     <table class="fee-table">
       <thead>
         <tr>
-          <th scope="col"><span data-lang="ko">한국피지컬인공지능학회</span><span data-lang="en">KSPAI</span></th>
-          <th scope="col"><span data-lang="ko">삶의질정보학회</span><span data-lang="en">KLife</span></th>
+          <th scope="col"><span data-lang="ko">분과</span><span data-lang="en">Track</span><span data-lang="fr">Thématique</span></th>
+          <th scope="col"><span data-lang="ko">주요 주제</span><span data-lang="en">Topics</span><span data-lang="fr">Sujets</span></th>
         </tr>
       </thead>
       <tbody>
-        <tr><td><span data-lang="ko">피지컬AI 윤리및인문학</span><span data-lang="en">Physical AI Ethics &amp; Humanities</span><span data-lang="fr">Éthique et sciences humaines de l'IA physique</span></td><td><span data-lang="ko">삶과 교육</span><span data-lang="en">Life &amp; Education</span><span data-lang="fr">Vie et éducation</span></td></tr>
-        <tr><td><span data-lang="ko">피지컬AI 교육</span><span data-lang="en">Physical AI Education</span><span data-lang="fr">Enseignement de l'IA physique</span></td><td><span data-lang="ko">삶과 기술</span><span data-lang="en">Life &amp; Technology</span><span data-lang="fr">Vie et technologie</span></td></tr>
-        <tr><td><span data-lang="ko">피지컬AI 융합및창업</span><span data-lang="en">Physical AI Convergence &amp; Entrepreneurship</span><span data-lang="fr">Convergence et entrepreneuriat en IA physique</span></td><td><span data-lang="ko">삶과 간호</span><span data-lang="en">Life &amp; Nursing</span><span data-lang="fr">Vie et soins infirmiers</span></td></tr>
-        <tr><td><span data-lang="ko">피지컬AI 비전및인식</span><span data-lang="en">Physical AI Vision &amp; Perception</span><span data-lang="fr">Vision et perception en IA physique</span></td><td><span data-lang="ko">삶과 치료</span><span data-lang="en">Life &amp; Therapy</span><span data-lang="fr">Vie et thérapie</span></td></tr>
-        <tr><td><span data-lang="ko">피지컬AI 시스템</span><span data-lang="en">Physical AI Systems</span><span data-lang="fr">Systèmes d'IA physique</span></td><td><span data-lang="ko">삶과 보건</span><span data-lang="en">Life &amp; Public Health</span><span data-lang="fr">Vie et santé publique</span></td></tr>
-        <tr><td><span data-lang="ko">피지컬AI 국방및무기시스템</span><span data-lang="en">Physical AI Defense &amp; Weapon Systems</span><span data-lang="fr">IA physique pour la défense et les systèmes d'armes</span></td><td><span data-lang="ko">삶과 복지</span><span data-lang="en">Life &amp; Welfare</span><span data-lang="fr">Vie et protection sociale</span></td></tr>
-        <tr><td><span data-lang="ko">피지컬AI 보건의료</span><span data-lang="en">Physical AI Healthcare</span><span data-lang="fr">IA physique pour la santé</span></td><td><span data-lang="ko">삶과 관광문화</span><span data-lang="en">Life, Tourism &amp; Culture</span><span data-lang="fr">Vie, tourisme et culture</span></td></tr>
+        {%- for t in site.data.research %}
+        <tr><td><span data-lang="ko">{{ t.title_ko }}</span><span data-lang="en">{{ t.title_en }}</span><span data-lang="fr">{{ t.title_fr }}</span></td><td><span data-lang="ko">{{ t.sub_ko }}</span><span data-lang="en">{{ t.sub_en }}</span><span data-lang="fr">{{ t.sub_fr }}</span></td></tr>
+        {%- endfor %}
       </tbody>
     </table>
   </div>
+  <p class="page-section-text">
+    <span data-lang="ko">이 학회 게시판은 한국피지컬인공지능학회 분과 논문만 접수합니다. 삶의질정보학회 분과 논문은 삶의질정보학회(<a href="mailto:paper@klife.re.kr">paper@klife.re.kr</a>)로 투고하십시오.</span>
+    <span data-lang="en">The KSPAI submission board accepts papers for KSPAI tracks only. For KLife tracks, submit to KLife (<a href="mailto:paper@klife.re.kr">paper@klife.re.kr</a>).</span><span data-lang="fr">La plateforme de soumission de la KSPAI n'accepte que les articles des thématiques KSPAI. Pour les thématiques KLife, soumettez à la KLife (<a href="mailto:paper@klife.re.kr">paper@klife.re.kr</a>).</span>
+  </p>
 </div>
 
 <!-- ── 등록비 안내 / Registration Fees ── -->

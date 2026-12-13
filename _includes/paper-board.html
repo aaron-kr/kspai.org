@@ -94,24 +94,10 @@
           <label for="{{ uid }}-track"><span data-lang="ko">투고 분야</span><span data-lang="en">Track</span><span data-lang="fr">Thématique</span> <b class="pb-req">*</b></label>
           <select id="{{ uid }}-track" name="track" required>
             <option value="">— 선택 / Select —</option>
-            {%- if b.kind == "journal" %}
-              {%- for area in site.data.research %}
-            <option value="{{ area.track_ko }}">{{ area.track_ko }} ({{ area.track_en }})</option>
-              {%- endfor %}
-            {%- else %}
-              {%- assign conf = site.data.conferences.upcoming | where: "id", b.conference_id | first -%}
-            <optgroup label="한국피지컬인공지능학회 (KSPAI)">
-              {%- for t in conf.topics %}
-              <option value="KSPAI · {{ t.ko }}">{{ t.ko }} ({{ t.en }})</option>
-              {%- endfor %}
-            </optgroup>
-            <optgroup label="{{ b.partner_society_ko }} ({{ b.partner_society_en }})">
-              {%- for t in b.partner_tracks %}
-              <option value="{{ b.partner_society_ko }} · {{ t.ko }}">{{ t.ko }} ({{ t.en }})</option>
-              {%- endfor %}
-            </optgroup>
-            {%- endif %}
-            <option value="기타">기타 (Other)</option>
+            {%- comment %} Same tracks for the journal and the conference (_data/research.yml); no 기타 option. {% endcomment %}
+            {%- for t in site.data.research %}
+            <option value="{{ t.title_ko }}">{{ t.title_ko }} ({{ t.title_en }})</option>
+            {%- endfor %}
           </select>
         </div>
 
@@ -120,19 +106,19 @@
           <label for="{{ uid }}-type"><span data-lang="ko">논문 종류</span><span data-lang="en">Article type</span><span data-lang="fr">Type d'article</span> <b class="pb-req">*</b></label>
           <select id="{{ uid }}-type" name="type" required>
             <option value="">— 선택 / Select —</option>
-            {%- for t in b.types %}<option value="{{ t.ko }}">{{ t.ko }} ({{ t.en }})</option>{%- endfor %}
+            {%- for t in b.types %}<option value="{{ t.title_ko }}">{{ t.title_ko }} ({{ t.title_en }})</option>{%- endfor %}
           </select>
           {%- else %}
           <label for="{{ uid }}-type"><span data-lang="ko">발표 형식</span><span data-lang="en">Presentation format</span><span data-lang="fr">Format de présentation</span> <b class="pb-req">*</b></label>
           <select id="{{ uid }}-type" name="type" required>
             <option value="">— 선택 / Select —</option>
-            {%- for t in b.formats %}<option value="{{ t.ko }}">{{ t.ko }} ({{ t.en }})</option>{%- endfor %}
+            {%- for t in b.formats %}<option value="{{ t.title_ko }}">{{ t.title_ko }} ({{ t.title_en }})</option>{%- endfor %}
           </select>
           {%- endif %}
         </div>
 
         <div class="pb-field pb-field--wide">
-          <label for="{{ uid }}-keywords"><span data-lang="ko">키워드 (국문·영문 각 5개 이상, 쉼표로 구분)</span><span data-lang="en">Keywords (5+ in Korean and English, comma-separated)</span><span data-lang="fr">Mots-clés (5 ou plus, en coréen et en anglais, séparés par des virgules)</span>{% if b.kind == "journal" %} <b class="pb-req">*</b>{% endif %}</label>
+          <label for="{{ uid }}-keywords"><span data-lang="ko">키워드 (국문·영문 각 5~7개, 쉼표로 구분)</span><span data-lang="en">Keywords (5–7 in Korean and English, comma-separated)</span><span data-lang="fr">Mots-clés (5 à 7, en coréen et en anglais, séparés par des virgules)</span>{% if b.kind == "journal" %} <b class="pb-req">*</b>{% endif %}</label>
           <input id="{{ uid }}-keywords" name="keywords" type="text" maxlength="500" {% if b.kind == "journal" %}required{% endif %}>
         </div>
       </fieldset>
@@ -250,8 +236,8 @@
         <label class="pb-check">
           <input type="checkbox" name="consent_ethics" required>
           <span>
-            <span data-lang="ko"><a href="{{ '/assets/files/kspai-copyright-ethics-forms.docx' | relative_url }}" download="KSPAI_저작권이양동의서_윤리서약서.docx">연구윤리 서약서</a>의 서약 사항(연구부정행위 금지, 중복 투고 금지, 정확한 결과 보고, 출처 명기, 정당한 저자 표시, 연구비·이해상충 기재, IRB/IACUC 승인)을 모두 확인하였으며, 학회 <a href="{{ '/journal/#ethics-reg' | relative_url }}">연구윤리규정</a>을 준수할 것을 서약합니다.</span>
-            <span data-lang="en">I have read every item of the <a href="{{ '/assets/files/kspai-copyright-ethics-forms.docx' | relative_url }}" download="KSPAI_저작권이양동의서_윤리서약서.docx">Research Ethics Pledge</a> (no plagiarism, fabrication or falsification; no duplicate submission; accurate reporting; citing sources; honest authorship; disclosing funding and conflicts of interest; IRB/IACUC approval) and pledge to follow the Society's <a href="{{ '/journal/#ethics-reg' | relative_url }}">research ethics rules</a>.</span><span data-lang="fr">J'ai lu chacun des points de l'<a href="{{ '/assets/files/kspai-copyright-ethics-forms.docx' | relative_url }}" download="KSPAI_저작권이양동의서_윤리서약서.docx">engagement d'éthique de la recherche</a> (pas de plagiat, de fabrication ni de falsification ; pas de double soumission ; résultats exacts ; citation des sources ; signature honnête ; déclaration des financements et des conflits d'intérêts ; approbation IRB/IACUC) et m'engage à respecter les <a href="{{ '/journal/#ethics-reg' | relative_url }}">règles d'éthique de la recherche</a> de la Société.</span>
+            <span data-lang="ko"><a href="{{ '/assets/files/kspai-copyright-ethics-forms.docx' | relative_url }}" download="KSPAI_저작권이양동의서_윤리서약서.docx">연구윤리 서약서</a>의 서약 사항(연구부정행위 금지, 중복 투고 금지, 정확한 결과 보고, 출처 명기, 정당한 저자 표시, 연구비·이해상충 기재, IRB/IACUC 승인, 생성형 AI 활용 명시)을 모두 확인하였으며, 학회 <a href="{{ '/journal/#ethics-reg' | relative_url }}">연구윤리규정</a>을 준수할 것을 서약합니다.</span>
+            <span data-lang="en">I have read every item of the <a href="{{ '/assets/files/kspai-copyright-ethics-forms.docx' | relative_url }}" download="KSPAI_저작권이양동의서_윤리서약서.docx">Research Ethics Pledge</a> (no plagiarism, fabrication or falsification; no duplicate submission; accurate reporting; citing sources; honest authorship; disclosing funding and conflicts of interest; IRB/IACUC approval; disclosing use of generative AI) and pledge to follow the Society's <a href="{{ '/journal/#ethics-reg' | relative_url }}">research ethics rules</a>.</span><span data-lang="fr">J'ai lu chacun des points de l'<a href="{{ '/assets/files/kspai-copyright-ethics-forms.docx' | relative_url }}" download="KSPAI_저작권이양동의서_윤리서약서.docx">engagement d'éthique de la recherche</a> (pas de plagiat, de fabrication ni de falsification ; pas de double soumission ; résultats exacts ; citation des sources ; signature honnête ; déclaration des financements et des conflits d'intérêts ; approbation IRB/IACUC ; déclaration de l'usage de l'IA générative) et m'engage à respecter les <a href="{{ '/journal/#ethics-reg' | relative_url }}">règles d'éthique de la recherche</a> de la Société.</span>
             <b class="pb-req">*</b>
           </span>
         </label>

@@ -30,9 +30,9 @@ boards:
     id: "inaugural"
     prefix: "J"                 # submission IDs: J-001, J-002 …
     kind: "journal"
-    title_ko: "「피지컬 AI 연구」 창간호 논문 모집"
-    title_en: "Call for Papers — Physical AI Research, Inaugural Issue"
-    title_fr: "Appel à contributions — Physical AI Research, premier numéro"
+    title_ko: "「피지컬인공지능 연구」 창간호 논문 모집"
+    title_en: "Call for Papers — Journal of Physical AI Research, Inaugural Issue"
+    title_fr: "Appel à contributions — Journal of Physical AI Research, premier numéro"
     opens: "2026-11-24T00:00:00+09:00"
     rounds:
       - label_ko: "상시 접수"
@@ -104,17 +104,8 @@ boards:
       - { ko: "포스터 발표 (현장)", en: "Poster (on-site)" }
       - { ko: "포스터 발표 (온라인)", en: "Poster (online)" }
       - { ko: "패들렛 발표", en: "Padlet" }
-    # KSPAI tracks come from _data/conferences.yml (topics); KLife tracks:
-    partner_society_ko: "삶의질정보학회"
-    partner_society_en: "KLife"
-    partner_tracks:
-      - { ko: "삶과 교육", en: "Life & Education" }
-      - { ko: "삶과 기술", en: "Life & Technology" }
-      - { ko: "삶과 간호", en: "Life & Nursing" }
-      - { ko: "삶과 치료", en: "Life & Therapy" }
-      - { ko: "삶과 보건", en: "Life & Public Health" }
-      - { ko: "삶과 복지", en: "Life & Welfare" }
-      - { ko: "삶과 관광문화", en: "Life, Tourism & Culture" }
+    # Tracks: _data/research.yml (same list as the journal). KLife (삶의질정보학회)
+    # papers are not accepted here: the society decided on 2026-12-13.
     files:
       - key: "manuscript"
         label_ko: "발표 논문 (2페이지)"

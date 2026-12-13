@@ -2,12 +2,12 @@
 layout: page
 title: 학술지
 title_ko: 학술지
-title_en: Physical AI Research (JKPAI)
-title_fr: Physical AI Research (JKPAI)
-subtitle_ko: 피지컬 AI 연구 — 학술지 소개 및 규정
+title_en: Journal of Physical AI Research (JPAI)
+title_fr: Journal of Physical AI Research (JPAI)
+subtitle_ko: 피지컬인공지능 연구 — 학술지 소개 및 규정
 subtitle_en: Journal overview, submission, review &amp; ethics regulations
 subtitle_fr: Présentation de la revue, règlements de soumission, d'évaluation et d'éthique
-description: 한국피지컬인공지능학회 학술지 「피지컬 AI 연구」(JKPAI) 소개, 투고규정, 발행규정, 심사규정, 연구윤리규정 안내.
+description: 한국피지컬인공지능학회 학술지 「피지컬인공지능 연구」(JPAI) 소개, 투고규정, 발행규정, 심사규정, 연구윤리규정 안내.
 permalink: /journal/
 ---
 
@@ -33,18 +33,18 @@ permalink: /journal/
     <span data-lang="en">Journal Overview</span><span data-lang="fr">Présentation de la revue</span>
   </h2>
   <p class="page-section-text">
-    <span data-lang="ko"><strong>「피지컬 AI 연구」(Physical AI Research, JKPAI)</strong>는 한국피지컬인공지능학회가 발행하는 정기 학술지로서, 피지컬 AI의 이론적·응용적 연구 성과를 국내외에 소개하는 것을 목적으로 합니다. 로보틱스, 체화지능, 자율시스템, 디지털 트윈, 인간-로봇 상호작용, 피지컬 AI 교육 등 관련 모든 분야의 독창적인 연구 논문 및 종설 논문을 게재합니다.</span>
-    <span data-lang="en"><strong><em>Physical AI Research</em> (JKPAI)</strong> is the peer-reviewed journal of the Korean Society for Physical AI (KSPAI). The journal publishes original research and review articles advancing theory and applications in Physical AI, including robotics, embodied intelligence, autonomous systems, digital twins, human-robot interaction, and Physical AI education.</span><span data-lang="fr"><strong><em>Physical AI Research</em> (JKPAI)</strong> est la revue à comité de lecture de la Société coréenne d'IA physique (KSPAI). Elle publie des articles de recherche originaux et des articles de synthèse qui font progresser la théorie et les applications de l'IA physique : robotique, intelligence incarnée, systèmes autonomes, jumeaux numériques, interaction humain-robot et enseignement de l'IA physique.</span>
+    <span data-lang="ko"><strong>「피지컬인공지능 연구」(Journal of Physical AI Research, JPAI)</strong>는 한국피지컬인공지능학회가 발행하는 정기 학술지로서, 피지컬 AI의 이론적·응용적 연구 성과를 국내외에 소개하는 것을 목적으로 합니다. 로보틱스, 체화지능, 자율시스템, 디지털 트윈, 인간-로봇 상호작용, 피지컬 AI 교육 등 관련 모든 분야의 독창적인 연구 논문 및 종설 논문을 게재합니다.</span>
+    <span data-lang="en"><strong><em>Journal of Physical AI Research</em> (JPAI)</strong> is the peer-reviewed journal of the Korean Society for Physical AI (KSPAI). The journal publishes original research and review articles advancing theory and applications in Physical AI, including robotics, embodied intelligence, autonomous systems, digital twins, human-robot interaction, and Physical AI education.</span><span data-lang="fr"><strong><em>Journal of Physical AI Research</em> (JPAI)</strong> est la revue à comité de lecture de la Société coréenne d'IA physique (KSPAI). Elle publie des articles de recherche originaux et des articles de synthèse qui font progresser la théorie et les applications de l'IA physique : robotique, intelligence incarnée, systèmes autonomes, jumeaux numériques, interaction humain-robot et enseignement de l'IA physique.</span>
   </p>
 
   <div class="journal-meta-grid">
     <div class="journal-meta-item">
       <span class="meta-label">JOURNAL NAME</span>
-      <strong>피지컬 AI 연구 (Physical AI Research)</strong>
+      <strong>피지컬인공지능 연구 (Journal of Physical AI Research)</strong>
     </div>
     <div class="journal-meta-item">
       <span class="meta-label">ABBREVIATION</span>
-      <strong>JKPAI</strong>
+      <strong>JPAI</strong>
     </div>
     <div class="journal-meta-item">
       <span class="meta-label">PUBLISHER</span>
@@ -112,19 +112,19 @@ permalink: /journal/
       <div class="regulation-body">
         <span data-lang="ko">투고자는 논문의 투고 분야를 명시하여 투고하여야 하며, 편집위원회에서 투고 분야의 적합성 여부에 따라 최종 분야를 결정하고 투고자에게 통보한다.
         <ol>
-          {% for area in site.data.research %}
-          <li>{{ area.track_ko }}{% if area.track_sub_ko %} ({{ area.track_sub_ko }}){% endif %}</li>
+          {% for t in site.data.research %}
+          <li>{{ t.title_ko }} ({{ t.sub_ko }})</li>
           {% endfor %}
         </ol></span>
         <span data-lang="en">Authors must indicate the relevant research track at submission. The editorial board makes the final determination of track assignment and notifies the author.
         <ol>
-          {% for area in site.data.research %}
-          <li>{{ area.track_en }}{% if area.track_sub_en %} ({{ area.track_sub_en }}){% endif %}</li>
+          {% for t in site.data.research %}
+          <li>{{ t.title_en }} ({{ t.sub_en }})</li>
           {% endfor %}
         </ol></span><span data-lang="fr">Authors must indicate the relevant research track at submission. The editorial board makes the final determination of track assignment and notifies the author.
         <ol>
-          {% for area in site.data.research %}
-          <li>{{ area.track_fr | default: area.track_en }}{% if area.track_sub_en %} ({{ area.track_sub_fr | default: area.track_sub_en }}){% endif %}</li>
+          {% for t in site.data.research %}
+          <li>{{ t.title_fr }} ({{ t.sub_fr }})</li>
           {% endfor %}
         </ol></span>
       </div>
@@ -171,8 +171,8 @@ permalink: /journal/
     <div class="regulation-article">
       <span class="regulation-num">제 8 조</span>
       <div class="regulation-body">
-        <span data-lang="ko">국문 및 영문으로 원고 제목, 저자 성명 및 소속을 명기하여야 하며, 국문 요약은 500자 내외, 영문 요약은 250 단어 내외로 작성한다. 국문 및 영문 키워드는 각 5개 이상 작성한다. 또한 논문에 관련된 사항을 책임지는 교신저자(Corresponding Author)를 표기하여야 한다.</span>
-        <span data-lang="en">The title, author names, and affiliations must be provided in both Korean and English. The Korean abstract should be approximately 500 characters; the English abstract approximately 250 words. At least 5 keywords must be provided in each language. A corresponding author responsible for the paper must be clearly identified.</span><span data-lang="fr">Le titre, les noms des auteurs et leurs affiliations doivent être fournis en coréen et en anglais. Le résumé en coréen compte environ 500 caractères ; le résumé en anglais environ 250 mots. Au moins 5 mots-clés sont requis dans chaque langue. L'auteur correspondant doit être clairement identifié.</span>
+        <span data-lang="ko">국문 및 영문으로 원고 제목, 저자 성명 및 소속을 명기하여야 하며, 국문 요약은 500자 내외, 영문 요약은 300 단어 내외로 작성한다. 국문 및 영문 키워드는 각 5~7개 작성한다. 또한 논문에 관련된 사항을 책임지는 교신저자(Corresponding Author)를 표기하여야 한다.</span>
+        <span data-lang="en">The title, author names, and affiliations must be provided in both Korean and English. The Korean abstract should be approximately 500 characters; the English abstract approximately 300 words. Provide 5–7 keywords in each language. A corresponding author responsible for the paper must be clearly identified.</span><span data-lang="fr">Le titre, les noms des auteurs et leurs affiliations doivent être fournis en coréen et en anglais. Le résumé en coréen compte environ 500 caractères ; le résumé en anglais environ 300 mots. Fournir 5 à 7 mots-clés dans chaque langue. L'auteur correspondant doit être clairement identifié.</span>
       </div>
     </div>
 
@@ -206,7 +206,7 @@ permalink: /journal/
     <div class="regulation-article">
       <span class="regulation-num">제 11 조</span>
       <div class="regulation-body">
-        <span data-lang="ko">참고문헌은 본문 중 [1], [1-3], [1,2,5] 형식으로 인용하며, 참고문헌 목록은 인용 순서대로 영어로 작성한다.
+        <span data-lang="ko">참고문헌은 본문 중 [1], [1-3], [1,2,5] 형식으로 인용하며, 참고문헌 목록은 인용 순서대로 영어로 작성한다. 참고문헌은 15개 이상 작성한다.
         <ol>
           <li>학술 논문지: 저자명. (발행연도). 논문명. 학술지명, 권(호), 수록면수. DOI</li>
           <li>학술대회: 저자명. (연도). 논문명. In Proceedings of 학술대회명 (pp. 시작-끝). 주최기관명.</li>
@@ -214,14 +214,14 @@ permalink: /journal/
           <li>학위논문: 저자. (연도). 논문명. (석사/박사) 학위청구논문, 학교명, 도시.</li>
           <li>인터넷 인용: 저자명. (연도). 제목. URL</li>
         </ol></span>
-        <span data-lang="en">In-text citations use numbered format [1], [1-3], [1,2,5]. The reference list is ordered by citation appearance and must be written in English.
+        <span data-lang="en">In-text citations use numbered format [1], [1-3], [1,2,5]. The reference list is ordered by citation appearance and must be written in English. Include at least 15 references.
         <ol>
           <li>Journal article: Author(s). (Year). Title. Journal Name, Vol(No), pp. DOI</li>
           <li>Conference paper: Author(s). (Year). Title. In Proceedings of Conference Name (pp. start–end). Publisher.</li>
           <li>Book: Author(s). (Year). Title. City: Publisher.</li>
           <li>Thesis/Dissertation: Author. (Year). Title. (Master's/Doctoral thesis). University, City.</li>
           <li>Web source: Author(s). (Year). Title. Retrieved from URL</li>
-        </ol></span><span data-lang="fr">Les citations dans le texte sont numérotées : [1], [1-3], [1,2,5]. La liste des références suit l'ordre d'apparition des citations et doit être rédigée en anglais. <ol> <li>Article de revue : Auteur(s). (Année). Titre. Nom de la revue, Vol(No), pp. DOI</li> <li>Communication : Auteur(s). (Année). Titre. In Proceedings of Nom du congrès (pp. début–fin). Éditeur.</li> <li>Ouvrage : Auteur(s). (Année). Titre. Ville : Éditeur.</li> <li>Mémoire/Thèse : Auteur. (Année). Titre. (Mémoire de master/Thèse de doctorat). Université, Ville.</li> <li>Source web : Auteur(s). (Année). Titre. Consulté à l'adresse URL</li> </ol></span>
+        </ol></span><span data-lang="fr">Les citations dans le texte sont numérotées : [1], [1-3], [1,2,5]. La liste des références suit l'ordre d'apparition des citations et doit être rédigée en anglais. Au moins 15 références sont requises. <ol> <li>Article de revue : Auteur(s). (Année). Titre. Nom de la revue, Vol(No), pp. DOI</li> <li>Communication : Auteur(s). (Année). Titre. In Proceedings of Nom du congrès (pp. début–fin). Éditeur.</li> <li>Ouvrage : Auteur(s). (Année). Titre. Ville : Éditeur.</li> <li>Mémoire/Thèse : Auteur. (Année). Titre. (Mémoire de master/Thèse de doctorat). Université, Ville.</li> <li>Source web : Auteur(s). (Année). Titre. Consulté à l'adresse URL</li> </ol></span>
       </div>
     </div>
 
@@ -318,8 +318,8 @@ permalink: /journal/
     <div class="regulation-article">
       <span class="regulation-num">제 1 조</span>
       <div class="regulation-body">
-        <span data-lang="ko">「피지컬 AI 연구」는 한국피지컬인공지능학회가 발행하는 정기 학술지로, 연 2회(6월 30일, 12월 31일) 발행함을 원칙으로 한다. 필요한 경우 임시호 또는 특별호를 발간할 수 있다.</span>
-        <span data-lang="en"><em>Physical AI Research</em> is published twice annually (June 30 and December 31) by the Korean Society for Physical AI. Special or supplementary issues may be published as needed.</span><span data-lang="fr"><em>Physical AI Research</em> est publiée deux fois par an (30 juin et 31 décembre) par la Société coréenne d'IA physique. Des numéros spéciaux ou supplémentaires peuvent paraître selon les besoins.</span>
+        <span data-lang="ko">「피지컬인공지능 연구」는 한국피지컬인공지능학회가 발행하는 정기 학술지로, 연 2회(6월 30일, 12월 31일) 발행함을 원칙으로 한다. 필요한 경우 임시호 또는 특별호를 발간할 수 있다.</span>
+        <span data-lang="en"><em>Journal of Physical AI Research</em> is published twice annually (June 30 and December 31) by the Korean Society for Physical AI. Special or supplementary issues may be published as needed.</span><span data-lang="fr"><em>Journal of Physical AI Research</em> est publiée deux fois par an (30 juin et 31 décembre) par la Société coréenne d'IA physique. Des numéros spéciaux ou supplémentaires peuvent paraître selon les besoins.</span>
       </div>
     </div>
 
@@ -375,23 +375,25 @@ permalink: /journal/
         <span data-lang="ko">심사 결과는 다음과 같이 구분한다.
         <ol>
           <li><strong>게재 가 (Accept)</strong>: 수정 없이 게재 확정</li>
-          <li><strong>수정 후 게재 (Revise and Resubmit)</strong>: 요구 사항 수정 후 재심사 또는 편집위원 확인 후 게재</li>
+          <li><strong>수정 후 게재 (Minor Revision)</strong>: 경미한 수정 후 편집위원회의 확인을 거쳐 게재</li>
+          <li><strong>수정 후 재심 (Major Revision)</strong>: 수정한 원고를 다시 심사하여 게재 여부 결정</li>
           <li><strong>게재 불가 (Reject)</strong>: 게재 불가 결정</li>
         </ol></span>
         <span data-lang="en">Review decisions are categorized as follows.
         <ol>
           <li><strong>Accept</strong>: Paper accepted as submitted.</li>
-          <li><strong>Revise and Resubmit</strong>: Paper accepted pending revision; revised manuscript subject to re-review or editorial confirmation.</li>
+          <li><strong>Minor Revision</strong>: Paper accepted after minor revisions, confirmed by the editorial board.</li>
+          <li><strong>Major Revision</strong>: The revised manuscript is reviewed again before a decision is made.</li>
           <li><strong>Reject</strong>: Paper not accepted for publication.</li>
-        </ol></span><span data-lang="fr">Les décisions d'évaluation sont les suivantes. <ol> <li><strong>Acceptation</strong> : l'article est accepté en l'état.</li> <li><strong>Révision et nouvelle soumission</strong> : l'article est accepté sous réserve de révision ; le manuscrit révisé fait l'objet d'une nouvelle évaluation ou d'une confirmation par le comité de rédaction.</li> <li><strong>Rejet</strong> : l'article n'est pas accepté pour publication.</li> </ol></span>
+        </ol></span><span data-lang="fr">Les décisions d'évaluation sont les suivantes. <ol> <li><strong>Acceptation</strong> : l'article est accepté en l'état.</li> <li><strong>Révision mineure</strong> : l'article est accepté après des corrections mineures, vérifiées par le comité de rédaction.</li> <li><strong>Révision majeure</strong> : le manuscrit révisé est de nouveau évalué avant toute décision.</li> <li><strong>Rejet</strong> : l'article n'est pas accepté pour publication.</li> </ol></span>
       </div>
     </div>
 
     <div class="regulation-article">
       <span class="regulation-num">제 3 조</span>
       <div class="regulation-body">
-        <span data-lang="ko">심사위원 3인 중 2인 이상의 게재 가 판정이 있을 때 게재를 확정함을 원칙으로 한다. 심사 결과가 엇갈리는 경우 편집위원장이 추가 심사위원을 위촉하거나 편집위원회의 심의로 결정할 수 있다.</span>
-        <span data-lang="en">A paper is accepted when at least 2 of 3 reviewers recommend acceptance. In cases of divided review, the Editor-in-Chief may appoint an additional reviewer or refer the paper to the full editorial board.</span><span data-lang="fr">Un article est accepté lorsqu'au moins 2 des 3 évaluateurs recommandent son acceptation. En cas d'avis partagés, le rédacteur en chef peut désigner un évaluateur supplémentaire ou soumettre l'article à l'ensemble du comité de rédaction.</span>
+        <span data-lang="ko">심사위원 3인 중 2인 이상의 게재 가 판정이 있을 때 게재를 확정함을 원칙으로 한다. 수정 후 게재 판정은 수정 사항이 확인되면 게재 가로 본다. 심사 결과가 엇갈리는 경우 편집위원장이 추가 심사위원을 위촉하거나 편집위원회의 심의로 결정할 수 있다.</span>
+        <span data-lang="en">A paper is accepted when at least 2 of 3 reviewers recommend acceptance. A Minor Revision counts as acceptance once the revisions are confirmed. In cases of divided review, the Editor-in-Chief may appoint an additional reviewer or refer the paper to the full editorial board.</span><span data-lang="fr">Un article est accepté lorsqu'au moins 2 des 3 évaluateurs recommandent son acceptation. Une révision mineure vaut acceptation une fois les corrections vérifiées. En cas d'avis partagés, le rédacteur en chef peut désigner un évaluateur supplémentaire ou soumettre l'article à l'ensemble du comité de rédaction.</span>
       </div>
     </div>
 
@@ -406,8 +408,8 @@ permalink: /journal/
     <div class="regulation-article">
       <span class="regulation-num">제 5 조</span>
       <div class="regulation-body">
-        <span data-lang="ko">수정 후 게재 판정을 받은 저자는 수정 사항 및 수정 내용 요약서를 작성하여 지정된 기한 내에 제출하여야 한다. 기한 내 미제출 시 취소 처리될 수 있다.</span>
-        <span data-lang="en">Authors whose papers receive a "Revise and Resubmit" decision must submit the revised manuscript and a point-by-point response letter by the specified deadline. Failure to resubmit within the deadline may result in the paper being withdrawn.</span><span data-lang="fr">Les auteurs dont l'article reçoit la décision « Révision et nouvelle soumission » doivent remettre le manuscrit révisé et une lettre de réponse point par point dans le délai fixé. À défaut, l'article peut être retiré.</span>
+        <span data-lang="ko">수정 후 게재 또는 수정 후 재심 판정을 받은 저자는 수정 사항 및 수정 내용 요약서를 작성하여 지정된 기한 내에 제출하여야 한다. 기한 내 미제출 시 취소 처리될 수 있다.</span>
+        <span data-lang="en">Authors whose papers receive a "Minor Revision" or "Major Revision" decision must submit the revised manuscript and a point-by-point response letter by the specified deadline. Failure to resubmit within the deadline may result in the paper being withdrawn.</span><span data-lang="fr">Les auteurs dont l'article reçoit la décision « Révision mineure » ou « Révision majeure » doivent remettre le manuscrit révisé et une lettre de réponse point par point dans le délai fixé. À défaut, l'article peut être retiré.</span>
       </div>
     </div>
 
@@ -436,8 +438,8 @@ permalink: /journal/
     <div class="regulation-article">
       <span class="regulation-num">제 1 조 (목적)</span>
       <div class="regulation-body">
-        <span data-lang="ko">본 규정은 한국피지컬인공지능학회가 발행하는 「피지컬 AI 연구」에 투고하는 저자와 심사에 참여하는 위원들이 지켜야 할 연구윤리 기준을 제시함으로써 학술 연구의 진실성을 확보함을 목적으로 한다.</span>
-        <span data-lang="en">These regulations establish research ethics standards for authors submitting to and reviewers participating in <em>Physical AI Research</em>, published by KSPAI, with the aim of ensuring the integrity of scholarly research.</span><span data-lang="fr">Le présent règlement fixe les normes d'éthique de la recherche applicables aux auteurs et aux évaluateurs de <em>Physical AI Research</em>, publiée par la KSPAI, afin de garantir l'intégrité de la recherche scientifique.</span>
+        <span data-lang="ko">본 규정은 한국피지컬인공지능학회가 발행하는 「피지컬인공지능 연구」에 투고하는 저자와 심사에 참여하는 위원들이 지켜야 할 연구윤리 기준을 제시함으로써 학술 연구의 진실성을 확보함을 목적으로 한다.</span>
+        <span data-lang="en">These regulations establish research ethics standards for authors submitting to and reviewers participating in <em>Journal of Physical AI Research</em>, published by KSPAI, with the aim of ensuring the integrity of scholarly research.</span><span data-lang="fr">Le présent règlement fixe les normes d'éthique de la recherche applicables aux auteurs et aux évaluateurs de <em>Journal of Physical AI Research</em>, publiée par la KSPAI, afin de garantir l'intégrité de la recherche scientifique.</span>
       </div>
     </div>
 
@@ -453,6 +455,7 @@ permalink: /journal/
           <li>동일 논문을 두 개 이상의 학술지에 중복 투고하여서는 아니 된다.</li>
           <li>연구비 지원 및 이해상충에 관한 사항을 반드시 기재한다.</li>
           <li>인간 및 동물 대상 연구는 해당 기관의 윤리위원회(IRB) 또는 IACUC의 승인을 받아야 하며, 논문에 그 내용을 명시한다.</li>
+          <li>생성형 AI 등 AI 도구를 활용한 경우 그 사실과 활용 범위를 논문에 명시한다. AI 도구는 저자가 될 수 없으며, 논문 내용에 대한 책임은 저자에게 있다.</li>
         </ol></span>
         <span data-lang="en">Authors must comply with the following obligations.
         <ol>
@@ -463,7 +466,8 @@ permalink: /journal/
           <li>Do not submit the same paper to more than one journal simultaneously.</li>
           <li>Disclose all funding sources and conflicts of interest.</li>
           <li>Research involving human subjects or animals must have received approval from the relevant ethics committee (IRB or IACUC), and this must be stated in the paper.</li>
-        </ol></span><span data-lang="fr">Les auteurs doivent respecter les obligations suivantes. <ol> <li>Présenter les résultats de recherche avec exactitude et fidélité.</li> <li>S'abstenir de toute fraude scientifique, notamment le plagiat, la fabrication et la falsification de données.</li> <li>Citer correctement toutes les sources lorsqu'ils font référence aux travaux d'autrui.</li> <li>Inclure comme auteurs toutes les personnes ayant contribué de manière substantielle, et exclure celles qui n'y ont pas contribué. (Interdits : auteurs honorifiques, auteurs fantômes)</li> <li>Ne pas soumettre le même article à plusieurs revues simultanément.</li> <li>Déclarer toutes les sources de financement et tous les conflits d'intérêts.</li> <li>Les recherches impliquant des sujets humains ou des animaux doivent avoir été approuvées par le comité d'éthique compétent (IRB ou IACUC), ce qui doit être mentionné dans l'article.</li> </ol></span>
+          <li>Disclose in the paper any use of generative AI or other AI tools and its scope. AI tools cannot be listed as authors; the authors remain responsible for the paper's content.</li>
+        </ol></span><span data-lang="fr">Les auteurs doivent respecter les obligations suivantes. <ol> <li>Présenter les résultats de recherche avec exactitude et fidélité.</li> <li>S'abstenir de toute fraude scientifique, notamment le plagiat, la fabrication et la falsification de données.</li> <li>Citer correctement toutes les sources lorsqu'ils font référence aux travaux d'autrui.</li> <li>Inclure comme auteurs toutes les personnes ayant contribué de manière substantielle, et exclure celles qui n'y ont pas contribué. (Interdits : auteurs honorifiques, auteurs fantômes)</li> <li>Ne pas soumettre le même article à plusieurs revues simultanément.</li> <li>Déclarer toutes les sources de financement et tous les conflits d'intérêts.</li> <li>Les recherches impliquant des sujets humains ou des animaux doivent avoir été approuvées par le comité d'éthique compétent (IRB ou IACUC), ce qui doit être mentionné dans l'article.</li> <li>Déclarer dans l'article tout recours à l'IA générative ou à d'autres outils d'IA, ainsi que l'étendue de cet usage. Un outil d'IA ne peut pas être auteur ; les auteurs restent responsables du contenu de l'article.</li> </ol></span>
       </div>
     </div>
 

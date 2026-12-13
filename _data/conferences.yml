@@ -83,7 +83,7 @@ upcoming:
       Papers are accepted from December 1 to 31, 2026.
     description_fr: "Le 2e congrès conjoint KSPAI–KLife, organisé par la KSPAI et la Korea Quality of Life Information Society avec la Jeonju National University of Education. Il se tient sur deux jours au Teacher Education Center de l'université, avec des communications orales, des posters et des présentations Padlet, en ligne et sur place. Les articles sont acceptés du 1er au 31 décembre 2026."
 
-    # ── Topics (KSPAI tracks — KLife tracks are listed on the conference page) ──
+    # ── Topics (KSPAI tracks; same list as _data/research.yml — keep in step) ──
     topics:
       - ko: "피지컬AI 윤리및인문학"
         en: "Physical AI Ethics & Humanities"
@@ -106,6 +106,9 @@ upcoming:
       - ko: "피지컬AI 보건의료"
         en: "Physical AI Healthcare"
         fr: "IA physique pour la santé"
+      - ko: "피지컬AI 제조공정"
+        en: "Physical AI Manufacturing Processes"
+        fr: "IA physique pour les procédés de fabrication"
 
     # ── Awards ──
     awards:

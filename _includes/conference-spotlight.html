@@ -80,7 +80,8 @@
           </a>
           {% endif %}
           {% else %}
-          <a href="{{ '/submit/' | relative_url }}" class="btn btn-outline">
+          {%- if conf.submit_link and conf.submit_link != "" %}{% assign submit_href = conf.submit_link %}{% else %}{% assign submit_href = '/submit/' %}{% endif %}
+          <a href="{{ submit_href | relative_url }}" class="btn btn-outline">
             <span data-lang="ko">논문 투고</span>
             <span data-lang="en">Submit a Paper</span><span data-lang="fr">Soumettre un article</span>
           </a>

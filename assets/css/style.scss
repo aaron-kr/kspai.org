@@ -1133,6 +1133,9 @@ section {
   display: grid; grid-template-columns: repeat(3, 1fr);
   gap: 20px;
 }
+/* Homepage: 8 tracks fill two rows of 4 (the later breakpoints still apply) */
+.research-grid-home { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 1100px) { .research-grid-home { grid-template-columns: 1fr 1fr; } }
 .research-card {
   background: var(--bg-card);
   border: 1px solid var(--border-subtle);

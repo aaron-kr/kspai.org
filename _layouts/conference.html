@@ -128,6 +128,11 @@ layout: default
           <span data-lang="ko">논문 접수 →</span>
           <span data-lang="en">Submit Paper →</span><span data-lang="fr">Soumettre un article →</span>
         </a>
+        {% elsif conf.submit_link and conf.submit_link != "" and conf.status == "cfp-open" %}
+        <a href="{{ conf.submit_link | relative_url }}" class="btn btn-primary">
+          <span data-lang="ko">논문 투고 →</span>
+          <span data-lang="en">Submit a Paper →</span><span data-lang="fr">Soumettre un article →</span>
+        </a>
         {% else %}
         <a href="{{ '/submit/' | relative_url }}" class="btn btn-primary">
           <span data-lang="ko">논문 투고 안내</span>

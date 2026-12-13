@@ -55,7 +55,7 @@ permalink: /research/
     <span data-lang="en">Get Involved</span>
   </h2>
   <p class="page-section-text">
-    <span data-lang="ko">피지컬 AI 연구에 관심 있는 연구자와 기관의 참여를 환영합니다. 공동 연구, 학술대회 발표, 논문 투고 등 다양한 방식으로 학회 활동에 참여하실 수 있습니다.</span>
+    <span data-lang="ko">피지컬인공지능 연구에 관심 있는 연구자와 기관의 참여를 환영합니다. 공동 연구, 학술대회 발표, 논문 투고 등 다양한 방식으로 학회 활동에 참여하실 수 있습니다.</span>
     <span data-lang="en">We welcome researchers and institutions interested in Physical AI research. You can participate in society activities through collaborative research, conference presentations, paper submissions, and more.</span>
   </p>
   <div class="section-actions">

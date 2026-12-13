@@ -21,12 +21,12 @@ permalink: /resources/
       <div class="download-card-body">
         <div class="download-badge"><span data-lang="ko">학술지 논문 양식</span><span data-lang="en">Journal Template</span></div>
         <div class="download-card-title">
-          <span data-lang="ko">피지컬 AI 연구 (JKPAI) 논문 양식 — HWP</span>
-          <span data-lang="en">Physical AI Research (JKPAI) Paper Template — HWP</span>
+          <span data-lang="ko">피지컬인공지능 연구 (JPAI) 논문 양식 — HWP</span>
+          <span data-lang="en">Journal of Physical AI Research (JPAI) Paper Template — HWP</span>
         </div>
         <p class="download-card-desc">
-          <span data-lang="ko">학술지 「피지컬 AI 연구」에 투고하는 논문에 사용합니다. (2026년 11월 개정)</span>
-          <span data-lang="en">For papers submitted to the journal <em>Physical AI Research</em> (JKPAI). (Revised November 2026)</span>
+          <span data-lang="ko">학술지 「피지컬인공지능 연구」에 투고하는 논문에 사용합니다. (2026년 11월 개정)</span>
+          <span data-lang="en">For papers submitted to the journal <em>Journal of Physical AI Research</em> (JPAI). (Revised November 2026)</span>
         </p>
       </div>
       <div class="download-card-actions">
