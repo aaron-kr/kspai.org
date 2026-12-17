@@ -100,9 +100,7 @@ boards:
     template_name: "공동학술대회 논문양식.hwp"
     formats:
       - { ko: "구두 발표 (현장)", en: "Oral (on-site)" }
-      - { ko: "구두 발표 (온라인)", en: "Oral (online)" }
       - { ko: "포스터 발표 (현장)", en: "Poster (on-site)" }
-      - { ko: "포스터 발표 (온라인)", en: "Poster (online)" }
       - { ko: "패들렛 발표", en: "Padlet" }
     # Tracks: _data/research.yml (same list as the journal). KLife (삶의질정보학회)
     # papers are not accepted here: the society decided on 2026-12-13.

@@ -11,6 +11,9 @@ Dates are commit dates (KST). Entries before 2026-10-29 were reconstructed from 
 
 ## 2026-12-17
 
+### Content
+- **Conference board formats:** removed the online oral and online poster options from "Presentation format" (`paper_boards.yml`). Left: oral (on-site), poster (on-site), Padlet.
+
 ### Fixes
 - **Blank dropdowns on both submission boards:** "Presentation format" (`/submit/conference/`) and "Article type" (`/submit/inaugural/`) listed only empty options, and because the field is required, the forms could not be submitted. `paper-board.html` read `title_ko`/`title_en`, the field names in `research.yml`, but `formats` and `types` in `paper_boards.yml` use `ko`/`en`. Broken since the 2026-12-13 track change.
 
