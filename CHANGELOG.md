@@ -9,6 +9,11 @@ Dates are commit dates (KST). Entries before 2026-10-29 were reconstructed from 
 
 ---
 
+## 2026-12-17
+
+### Fixes
+- **Blank dropdowns on both submission boards:** "Presentation format" (`/submit/conference/`) and "Article type" (`/submit/inaugural/`) listed only empty options, and because the field is required, the forms could not be submitted. `paper-board.html` read `title_ko`/`title_en`, the field names in `research.yml`, but `formats` and `types` in `paper_boards.yml` use `ko`/`en`. Broken since the 2026-12-13 track change.
+
 ## 2026-12-13
 
 Society decisions sent to 학술교육원 (online submission system). The owner forwarded the answers; everything below applies them.

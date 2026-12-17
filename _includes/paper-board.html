@@ -106,13 +106,13 @@
           <label for="{{ uid }}-type"><span data-lang="ko">논문 종류</span><span data-lang="en">Article type</span><span data-lang="fr">Type d'article</span> <b class="pb-req">*</b></label>
           <select id="{{ uid }}-type" name="type" required>
             <option value="">— 선택 / Select —</option>
-            {%- for t in b.types %}<option value="{{ t.title_ko }}">{{ t.title_ko }} ({{ t.title_en }})</option>{%- endfor %}
+            {%- for t in b.types %}<option value="{{ t.ko }}">{{ t.ko }} ({{ t.en }})</option>{%- endfor %}
           </select>
           {%- else %}
           <label for="{{ uid }}-type"><span data-lang="ko">발표 형식</span><span data-lang="en">Presentation format</span><span data-lang="fr">Format de présentation</span> <b class="pb-req">*</b></label>
           <select id="{{ uid }}-type" name="type" required>
             <option value="">— 선택 / Select —</option>
-            {%- for t in b.formats %}<option value="{{ t.title_ko }}">{{ t.title_ko }} ({{ t.title_en }})</option>{%- endfor %}
+            {%- for t in b.formats %}<option value="{{ t.ko }}">{{ t.ko }} ({{ t.en }})</option>{%- endfor %}
           </select>
           {%- endif %}
         </div>
