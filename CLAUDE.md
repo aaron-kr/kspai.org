@@ -304,6 +304,7 @@ A `description:` containing `: ` (e.g. `분야: 로보틱스`) is invalid YAML; 
 | `/gallery/` | `pages/gallery.md` | ✅ New | Photo gallery; albums driven by `_data/gallery.yml` |
 | `/submit/inaugural/` | `pages/submit-inaugural.md` | ✅ New (temp) | 창간호 board — `paper-board.html` with `board="inaugural"` |
 | `/submit/conference/` | `pages/submit-conference.md` | ✅ New | 2027 winter conference board |
+| `/journal/papers/` | `pages/journal-papers.md` | ✅ New | 논문 게시판 — published papers, driven by `_data/journal_papers.yml`; PDFs in `assets/files/journal/<issue id>/` or Drive links |
 | `/news/call-for-papers/` | `_posts/2026-11-24-call-for-papers-boards.md` | ✅ New | 공지사항 for both boards (explicit permalink) |
 
 **Template file:** `assets/files/kspai-journal-template.hwp` — the HWP template download button on `/submit/`, `/resources/` and the 창간호 board points here.
@@ -339,6 +340,8 @@ Details:
 - **Email subject format:** `[JPAI 논문투고] 논문 제목`
 - **Template location:** `assets/files/kspai-journal-template.hwp` (replace the file in place to update; links use `download="KSPAI 논문양식.hwp"`). To edit its text, script Hancom Office NEO through COM (`HWPFrame.HwpObject`, `HAction` "AllReplace"). On this PC it opens and saves without a security prompt. Save the `.ps1` as UTF-8 **with BOM**, or Windows PowerShell 5.1 garbles the Korean. Wrap a single pair as `@(,@('a','b'))`, or PowerShell flattens it into characters. Run it in a `Start-Job` with a timeout: opening `.docx` in Hancom hangs on a dialog.
 - **Submission boards (since 2026-11-24):** `/submit/inaugural/` (창간호, temporary, until 2027-01-31) and `/submit/conference/` (2027 winter). Config `_data/paper_boards.yml`, include `paper-board.html`, JS `paper-board.js`. Backend is Google Apps Script in `scripts/submission-backend/` (files go to the society's Drive, rows to a Sheet). **Deadlines are duplicated** in `paper_boards.yml` (display) and `Code.gs` `BOARDS` (enforced): change both. Blank `endpoint` = boards show an email fallback.
+- **Terminology:** call the journal **학술지** (or 논문지), never 학회지: the society asked for this on 2026-12-17. The officer title 논문지부회장 stays.
+- **Published papers board (`/journal/papers/`):** to post a paper, add the PDF and an entry in `_data/journal_papers.yml`, then set the issue's `published: true`. The row-number field is `num`, not `no`: YAML reads a bare `no` key as boolean false.
 - **After the inaugural issue:** journal submissions move to the online submission/review system that (주)학술교육원 is building. The temporary 창간호 board should then be retired.
 
 ---

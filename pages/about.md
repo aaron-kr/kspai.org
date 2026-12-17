@@ -344,7 +344,7 @@ permalink: /about/
         <span data-lang="en">Inaugural issue of <em>Journal of Physical AI Research</em> (JPAI)</span><span data-lang="fr">Premier numéro de <em>Journal of Physical AI Research</em> (JPAI)</span>
       </div>
       <p class="timeline-desc">
-        <span data-lang="ko">학회지 「피지컬인공지능 연구(Journal of Physical AI Research, JPAI)」 제1권 제1호 발행.</span>
+        <span data-lang="ko">학술지 「피지컬인공지능 연구(Journal of Physical AI Research, JPAI)」 제1권 제1호 발행.</span>
         <span data-lang="en">Publication of Volume 1, Issue 1 of <em>Journal of Physical AI Research</em> (JPAI).</span><span data-lang="fr">Publication du volume 1, numéro 1 de <em>Journal of Physical AI Research</em> (JPAI).</span>
       </p>
     </div>

@@ -51,7 +51,7 @@ const translations = {
   "society.f2": { ko: "연차 학술대회 및 워크숍 개최",              en: "Annual conferences and workshops", fr: "Congrès et ateliers annuels" },
   "society.f3": { ko: "국제 학술 교류 및 협력",                   en: "International academic exchange and cooperation", fr: "Échanges et coopération scientifiques internationaux" },
   "society.f4": { ko: "산학연 공동 연구 프로젝트",                 en: "Joint industry–academia–research projects", fr: "Projets communs industrie–université–recherche" },
-  "society.f5": { ko: "학회지 및 뉴스레터 발행",                  en: "Society journal and newsletter publication", fr: "Publication de la revue et de la lettre d'information de la Société" },
+  "society.f5": { ko: "학술지 및 뉴스레터 발행",                  en: "Society journal and newsletter publication", fr: "Publication de la revue et de la lettre d'information de la Société" },
 
   "institute.name":    { ko: "한국피지컬인공지능교육연구소", en: "Korean Institute of Physical AI Education & Research", fr: "Institut coréen d'enseignement et de recherche en IA physique" },
   "institute.name.en": { ko: "Korean Institute of Physical AI Education & Research", en: "한국피지컬인공지능교육연구소" },
@@ -111,7 +111,8 @@ const translations = {
   "footer.society.bylaws":  { ko: "정관",    en: "Bylaws", fr: "Statuts" },
   "footer.academic.conf":   { ko: "학술대회", en: "Conferences", fr: "Congrès" },
   "footer.academic.submit": { ko: "논문투고", en: "Submit a Paper", fr: "Soumettre un article" },
-  "footer.academic.journal":{ ko: "학회지",  en: "Journal", fr: "Revue" },
+  "footer.academic.journal":{ ko: "학술지",  en: "Journal", fr: "Revue" },
+  "footer.academic.papers": { ko: "논문 게시판", en: "Published Papers", fr: "Articles publiés" },
   "footer.academic.seminar":{ ko: "세미나",  en: "Seminars", fr: "Séminaires" },
   "footer.join.membership": { ko: "회원가입", en: "Membership", fr: "Adhésion" },
   "footer.join.notice":     { ko: "공지사항", en: "Notices", fr: "Avis" },

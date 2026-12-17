@@ -24,7 +24,7 @@ permalink: /join/
       <span class="about-feature-icon">📖</span>
       <div>
         <strong><span data-lang="ko">학술지 구독</span><span data-lang="en">Journal Access</span></strong>
-        <p><span data-lang="ko">학회지 전문 열람 및 디지털 아카이브 접근</span><span data-lang="en">Full access to the journal and digital archives</span></p>
+        <p><span data-lang="ko">학술지 전문 열람 및 디지털 아카이브 접근</span><span data-lang="en">Full access to the journal and digital archives</span></p>
       </div>
     </div>
     <div class="about-feature-item">

@@ -12,6 +12,12 @@ Dates are commit dates (KST). Entries before 2026-10-29 were reconstructed from 
 ## 2026-12-17
 
 ### Content
+- **학회지 → 학술지:** the society asked to stop calling the journal 학회지. Replaced all 11 uses (nav, footer, `lang.js`, about, join, privacy, the conference board page, an old news post, README). 학술지 matches the wording already on `/journal/` and `/resources/`. The officer title 논문지부회장 is unchanged.
+
+### Features
+- **논문 게시판 / Published Papers board** at `/journal/papers/` (`pages/journal-papers.md`), for the inaugural-issue papers. Data: `_data/journal_papers.yml` (one block per issue, papers listed under it). Each row shows number, type, title/authors, pages and a PDF button; clicking a row opens the abstract, keywords, citation and download button. Search filter and per-paper link anchors (`#jpai-1-1-01`) in `assets/js/journal-papers.js`. PDFs go in `assets/files/journal/<issue id>/` or can be Google Drive share links. Until `published: true`, the issue shows a "coming soon" note linking to the 창간호 board. Linked from the nav (학술활동), the footer and the `/journal/` jump nav. KO/EN/FR.
+
+### Content
 - **Conference board formats:** removed the online oral and online poster options from "Presentation format" (`paper_boards.yml`). Left: oral (on-site), poster (on-site), Padlet.
 
 ### Fixes

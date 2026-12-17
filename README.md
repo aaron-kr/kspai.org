@@ -167,7 +167,7 @@ Open `_data/nav.yml`. The entire nav — desktop dropdowns, dividers, and mobile
       title_en: "Conferences"
       url: /conferences/
     - divider: true             # ← horizontal separator line
-    - title_ko: "학회지"
+    - title_ko: "학술지"
       title_en: "Journal"
       url: /journal/
 ```

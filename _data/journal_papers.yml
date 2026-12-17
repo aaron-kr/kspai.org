@@ -1,0 +1,47 @@
+# ═══════════════════════════════════════════════════════════════
+#  _data/journal_papers.yml — 논문 게시판 (published papers board)
+#
+#  Drives /journal/papers/ (pages/journal-papers.md). One block per
+#  issue, newest first. Each paper is one row on the board; clicking a
+#  row opens its abstract, keywords, citation and download button.
+#
+#  HOW TO POST A PAPER
+#    1. Put the PDF in assets/files/journal/<issue id>/ with a short
+#       ASCII file name, e.g. assets/files/journal/v1n1/jpai-1-1-01.pdf
+#       (or upload it to Google Drive, share it "anyone with the link",
+#       and paste the share link in pdf: — Drive links open in a new tab).
+#    2. Add an entry under that issue's papers: (copy the example below).
+#    3. Commit and push. GitHub Pages republishes in about a minute.
+#
+#  Fields marked (optional) can be left out. *_fr fields are optional:
+#  French falls back to English.
+# ═══════════════════════════════════════════════════════════════
+
+issues:
+
+  - id: "v1n1"                       # used in file folders and row anchors
+    volume: 1
+    number: 1
+    label_ko: "제1권 제1호 (창간호)"
+    label_en: "Vol. 1, No. 1 (Inaugural Issue)"
+    label_fr: "Vol. 1, n° 1 (premier numéro)"
+    published: false                 # true once the issue is out: shows the date and papers
+    date: "2027-03-31"               # publication date (YYYY-MM-DD); shown when published
+    full_pdf: ""                     # (optional) the whole issue as one PDF
+    papers: []
+    # ── Example entry: copy it into papers: above (replace the [] ) ──
+    # papers:
+    #   - num: 1                                   # order in the issue (row number)
+    #     type: "연구논문"                         # 연구논문 or 종설논문
+    #     title_ko: "피지컬 AI 기반 …에 관한 연구"
+    #     title_en: "A Study on … Based on Physical AI"
+    #     authors_ko: "홍길동, 김철수"
+    #     authors_en: "Gildong Hong, Cheolsu Kim"
+    #     affiliations: "한밭대학교"            # (optional)
+    #     pages: "1-8"
+    #     keywords_ko: ["피지컬 AI", "로보틱스"]  # (optional)
+    #     keywords_en: ["Physical AI", "Robotics"] # (optional)
+    #     abstract_ko: "…"                       # (optional)
+    #     abstract_en: "…"                       # (optional)
+    #     doi: ""                                # (optional) e.g. 10.xxxx/jpai.2027.1.1.1
+    #     pdf: "/assets/files/journal/v1n1/jpai-1-1-01.pdf"

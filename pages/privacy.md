@@ -62,7 +62,7 @@ permalink: /privacy/
     <span data-lang="en">Article 3 — Purpose of Collection and Use</span>
   </h2>
   <p class="page-section-text">
-    <span data-lang="ko">수집된 개인정보는 다음의 목적으로 이용됩니다: 회원 관리 및 서비스 제공, 학술대회 및 행사 안내, 학회지 발간 및 논문 심사, 공지사항 및 뉴스레터 발송.</span>
+    <span data-lang="ko">수집된 개인정보는 다음의 목적으로 이용됩니다: 회원 관리 및 서비스 제공, 학술대회 및 행사 안내, 학술지 발간 및 논문 심사, 공지사항 및 뉴스레터 발송.</span>
     <span data-lang="en">Collected personal information is used for the following purposes: membership management and service provision, conference and event notifications, journal publication and paper review, and delivery of announcements and newsletters.</span>
   </p>
 </div>

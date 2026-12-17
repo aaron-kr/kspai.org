@@ -22,6 +22,7 @@ permalink: /journal/
   <a href="#review-reg"><span data-lang="ko">심사규정</span><span data-lang="en">Review Regs.</span><span data-lang="fr">Évaluation</span></a>
   <a href="#ethics-reg"><span data-lang="ko">연구윤리규정</span><span data-lang="en">Ethics</span><span data-lang="fr">Éthique</span></a>
   <a href="#editorial-reg"><span data-lang="ko">편집위원회 규정</span><span data-lang="en">Editorial Board</span><span data-lang="fr">Comité de rédaction</span></a>
+  <a href="/journal/papers/"><span data-lang="ko">논문 게시판 →</span><span data-lang="en">Published Papers →</span><span data-lang="fr">Articles publiés →</span></a>
 </nav>
 
 <!-- ════════════════════════════════

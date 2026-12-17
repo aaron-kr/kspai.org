@@ -58,10 +58,14 @@
       title_fr: "Soumission au congrès"
       url: /submit/conference/
     - divider: true
-    - title_ko: "학회지"
+    - title_ko: "학술지"
       title_en: "Journal"
       title_fr: "Revue"
       url: /journal/
+    - title_ko: "논문 게시판"
+      title_en: "Published Papers"
+      title_fr: "Articles publiés"
+      url: /journal/papers/
     - title_ko: "세미나"
       title_en: "Seminars"
       title_fr: "Séminaires"

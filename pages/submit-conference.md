@@ -47,7 +47,7 @@ permalink: /submit/conference/
       <div>
         <strong><span data-lang="ko">우수 논문 추천 · 학생 논문</span><span data-lang="en">Outstanding papers · students</span><span data-lang="fr">Meilleurs articles · étudiants</span></strong>
         <p>
-          <span data-lang="ko">우수 논문은 심사 후 학회지 등에 추천합니다 (발표하지 않으면 선정 취소). 대학생·고등학생 논문도 접수합니다.</span>
+          <span data-lang="ko">우수 논문은 심사 후 학술지 등에 추천합니다 (발표하지 않으면 선정 취소). 대학생·고등학생 논문도 접수합니다.</span>
           <span data-lang="en">Outstanding papers are recommended to the journals after review (cancelled if not presented). Undergraduate and high-school papers are welcome.</span><span data-lang="fr">Les meilleurs articles sont recommandés aux revues après évaluation (recommandation annulée en l'absence de présentation). Les articles d'étudiants de licence et de lycéens sont les bienvenus.</span>
         </p>
       </div>
